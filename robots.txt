@@ -1,11 +1,11 @@
 ﻿User-agent: *
-Allow: /yandex_5538fcf1c5eadd89.html
-Disallow: /
+Allow: /cv-PMAI/yandex_5538fcf1c5eadd89.html
+Disallow: /cv-PMAI/
 
 User-agent: Googlebot
-Allow: /yandex_5538fcf1c5eadd89.html
-Disallow: /
+Allow: /cv-PMAI/yandex_5538fcf1c5eadd89.html
+Disallow: /cv-PMAI/
 
 User-agent: Yandex
-Allow: /yandex_5538fcf1c5eadd89.html
-Disallow: /
+Allow: /cv-PMAI/yandex_5538fcf1c5eadd89.html
+Disallow: /cv-PMAI/
