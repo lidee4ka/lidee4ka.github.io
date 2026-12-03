@@ -1,6 +1,71 @@
 <!DOCTYPE html>
 <!-- saved from url=(0042)https://tools.pixelplus.ru/tools/v2/ui-kit -->
 <html lang="ru" style="--footer-visible-height: 0px;"><head>
+<script data-bb-gate="1">
+
+(function () {
+  var HASH = "a737c28b2bf295d99129a8eb61cdc05ed9ae5dba0a4b6d3b3918610a613a49df";
+  var KEY = "bb_proto_gate_v1";
+  if (sessionStorage.getItem(KEY) === "1") return;
+  function sha256(str) {
+    var enc = new TextEncoder().encode(str);
+    return crypto.subtle.digest("SHA-256", enc).then(function (buf) {
+      return Array.from(new Uint8Array(buf)).map(function (b) {
+        return b.toString(16).padStart(2, "0");
+      }).join("");
+    });
+  }
+  var css = document.createElement("style");
+  css.textContent = "html,body{overflow:hidden!important}"
+    + "#bb-gate{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;"
+    + "justify-content:center;background:#0f1419f2;color:#f4f6f8;font:500 16px/1.4 system-ui,sans-serif}"
+    + "#bb-gate .box{width:min(92vw,360px);padding:1.5rem;border-radius:14px;background:#1a222c;"
+    + "box-shadow:0 20px 50px #0008}"
+    + "#bb-gate h1{margin:0 0 .5rem;font-size:1.15rem}"
+    + "#bb-gate p{margin:0 0 1rem;opacity:.8;font-size:.92rem}"
+    + "#bb-gate input{width:100%;box-sizing:border-box;padding:.7rem .8rem;border-radius:10px;"
+    + "border:1px solid #3a4654;background:#0f1419;color:#fff;margin:0 0 .75rem}"
+    + "#bb-gate button{width:100%;padding:.7rem;border:0;border-radius:10px;background:#DDFD2C;"
+    + "color:#1a1c1f;font-weight:700;cursor:pointer}"
+    + "#bb-gate .err{color:#ff8e8e;min-height:1.2em;font-size:.85rem;margin:0 0 .5rem}";
+  document.documentElement.appendChild(css);
+  function lock() {
+    var gate = document.createElement("div");
+    gate.id = "bb-gate";
+    gate.innerHTML = '<div class="box"><h1>Закрытый прототип</h1>'
+      + '<p>Доступ по паролю. Ссылку и пароль выдаю лично.</p>'
+      + '<div class="err" id="bb-gate-err"></div>'
+      + '<input id="bb-gate-in" type="password" autocomplete="current-password" placeholder="Пароль" />'
+      + '<button type="button" id="bb-gate-go">Открыть</button></div>';
+    document.documentElement.appendChild(gate);
+    var input = document.getElementById("bb-gate-in");
+    var err = document.getElementById("bb-gate-err");
+    function tryUnlock() {
+      sha256(input.value).then(function (h) {
+        if (h === HASH) {
+          sessionStorage.setItem(KEY, "1");
+          gate.remove();
+          css.remove();
+          document.documentElement.style.overflow = "";
+          document.body && (document.body.style.overflow = "");
+        } else {
+          err.textContent = "Неверный пароль";
+          input.select();
+        }
+      });
+    }
+    document.getElementById("bb-gate-go").onclick = tryUnlock;
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") tryUnlock();
+    });
+    setTimeout(function () { input.focus(); }, 50);
+  }
+  if (document.body) lock();
+  else document.addEventListener("DOMContentLoaded", lock);
+})();
+
+</script>
+
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
 <meta name="yandex" content="noindex, nofollow, noarchive, noyaca" /><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
