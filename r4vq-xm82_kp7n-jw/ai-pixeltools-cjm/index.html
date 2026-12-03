@@ -75,24 +75,24 @@
 <meta name="author" content="Лидия Мялкина"/>
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
 <meta name="googlebot" content="noindex, nofollow"/>
-<link rel="canonical" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
-<link rel="alternate" hreflang="ru-RU" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
-<link rel="alternate" hreflang="x-default" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+<link rel="canonical" href="https://lidee4ka.github.io/r4vq-xm82_kp7n-jw/ai-pixeltools-cjm/"/>
+<link rel="alternate" hreflang="ru-RU" href="https://lidee4ka.github.io/r4vq-xm82_kp7n-jw/ai-pixeltools-cjm/"/>
+<link rel="alternate" hreflang="x-default" href="https://lidee4ka.github.io/r4vq-xm82_kp7n-jw/ai-pixeltools-cjm/"/>
 
 <meta property="og:type" content="article"/>
 <meta property="og:locale" content="ru_RU"/>
 <meta property="og:site_name" content="Лидия Мялкина · Product Manager"/>
 <meta property="og:title" content="Тестовое Пиксель Плюс: CJM и ТЗ AI Пиксель Тулс — Лидия Мялкина"/>
 <meta property="og:description" content="CJM, приоритет блокеров RICE и ТЗ с прототипом улучшения экрана промптов для AI Пиксель Тулс. Вакансия Product Manager в B2B SaaS."/>
-<meta property="og:url" content="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+<meta property="og:url" content="https://lidee4ka.github.io/r4vq-xm82_kp7n-jw/ai-pixeltools-cjm/"/>
 <meta property="og:image" content="https://lidee4ka.github.io/og-cover-ru.jpg?v=6"/>
-<meta property="og:image:alt" content="Лидия Мялкина — продакт-менеджер, тестовое задание Пиксель Плюс"/>
+<meta property="og:image:alt" content="Лидия Мялкина — продакт-менеджер, UX/UI, vibe-coding"/>
 
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Тестовое Пиксель Плюс: CJM и ТЗ — Лидия Мялкина"/>
 <meta name="twitter:description" content="CJM, RICE и ТЗ с прототипом для AI Пиксель Тулс. Product Manager, B2B SaaS."/>
 <meta name="twitter:image" content="https://lidee4ka.github.io/og-cover-ru.jpg?v=6"/>
-<meta name="twitter:image:alt" content="Лидия Мялкина — тестовое задание Пиксель Плюс"/>
+<meta name="twitter:image:alt" content="Лидия Мялкина — продакт-менеджер, UX/UI, vibe-coding"/>
 
 <script type="application/ld+json">
 {
@@ -106,7 +106,7 @@
   "author": {
     "@type": "Person",
     "name": "Лидия Мялкина",
-    "url": "https://lidee4ka.github.io/ai-pixeltools-cjm/",
+    "url": "https://lidee4ka.github.io/r4vq-xm82_kp7n-jw/ai-pixeltools-cjm/",
     "email": "lv@mialkina.ru"
   },
   "about": {
@@ -855,11 +855,18 @@
   }
   .site-footer .wrap {
     padding: 0;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: baseline;
-    justify-content: space-between;
     gap: 12px 24px;
+  }
+  .site-footer .foot-left {
+    justify-self: start;
+    text-align: left;
+  }
+  .site-footer .foot-right {
+    justify-self: end;
+    text-align: right;
   }
   .site-footer a {
     color: var(--link);
@@ -869,6 +876,8 @@
   .site-footer a:hover { color: var(--navy-ink); }
   .site-footer .slogan {
     margin: 0;
+    justify-self: center;
+    text-align: center;
     font-weight: 500;
     color: var(--ink);
   }
@@ -893,6 +902,18 @@
       width: 100%;
     }
     .site-footer { padding: 20px 0 36px; font-size: 12px; }
+    .site-footer .wrap {
+      grid-template-columns: 1fr;
+      justify-items: center;
+      text-align: center;
+      gap: 8px;
+    }
+    .site-footer .foot-left,
+    .site-footer .foot-right,
+    .site-footer .slogan {
+      justify-self: center;
+      text-align: center;
+    }
   }
 
   @media (max-width: 720px) {
@@ -1051,9 +1072,9 @@
     <h1>AI Пиксель Тулс: путь нового пользователя, блокеры и приоритеты</h1>
     <p class="doc-lead">
       Разбор сервиса <a href="https://ai.pixeltools.ru/" target="_blank" rel="noopener">ai.pixeltools.ru</a>
-      глазами нового пользователя: от регистрации до первых результатов.
-      Цель — понять задачу пользователя, зафиксировать препятствия, расставить приоритеты
-      и выбрать одно наиболее важное улучшение.
+      глазами нового пользователя: от&nbsp;регистрации до&nbsp;первых результатов.
+      Цель&nbsp;— понять задачу пользователя, зафиксировать препятствия, расставить приоритеты
+      и&nbsp;выбрать одно наиболее важное улучшение.
     </p>
     <dl class="doc-facts">
       <div>
@@ -1080,21 +1101,21 @@
   </header>
 
   <div class="note">
-    <strong>Первая польза для персонажа:</strong> за один сеанс увидеть видимость бренда в ответах ИИ,
-    тональность (репутация), конкурентное окружение и зацепки для усиления УТП.
-    Фокус разбора — путь <strong>создание проекта → первая польза</strong>, а не тестирование оплаты.
+    <strong>Первая польза для&nbsp;персонажа:</strong> за&nbsp;один сеанс увидеть видимость бренда в&nbsp;ответах ИИ,
+    тональность (репутация), конкурентное окружение и&nbsp;зацепки для&nbsp;усиления УТП.
+    Фокус разбора&nbsp;— путь <strong>создание проекта → первая польза</strong>, а&nbsp;не&nbsp;тестирование оплаты.
     <br/><br/>
-    Для PM BEANABOX первая польза — это не просто увидеть цифры, а понять, упоминается ли бренд в ответах нейросетей
-    на запросы его целевой аудитории (обжарщики, владельцы кафе, закупщики в фудтехе) и какие конкуренты при этом всплывают.
-    Если система подбирает конкурентов из другой ниши (например, маркетплейсы), ценность отчёта обнуляется:
-    нельзя ни отстроиться, ни усилить УТП на чужом конкурентном поле.
+    Для&nbsp;PM BEANABOX первая польза&nbsp;— это не&nbsp;просто увидеть цифры, а&nbsp;понять, упоминается ли&nbsp;бренд в&nbsp;ответах нейросетей
+    на&nbsp;запросы его целевой аудитории (обжарщики, владельцы кафе, закупщики в&nbsp;фудтехе) и&nbsp;какие конкуренты при&nbsp;этом всплывают.
+    Если система подбирает конкурентов из&nbsp;другой ниши (например, маркетплейсы), ценность отчёта обнуляется:
+    нельзя ни&nbsp;отстроиться, ни&nbsp;усилить УТП на&nbsp;чужом конкурентном поле.
   </div>
 
   <h2 id="cjm">1. Customer Journey Map</h2>
   <p class="meta">
-    Карта фиксирует полный путь от входа до первой пользы и показывает,
-    на каком этапе срывается задача пользователя. По ней собраны блокеры ниже.
-    Таблицу можно прокрутить вправо; клик по превью внизу увеличивает скрин.
+    Карта фиксирует полный путь от&nbsp;входа до&nbsp;первой пользы и&nbsp;показывает,
+    на&nbsp;каком этапе срывается задача пользователя. По&nbsp;ней собраны блокеры ниже.
+    Таблицу можно прокрутить вправо; клик по&nbsp;превью внизу увеличивает скрин.
   </p>
 
   <div class="cjm-scroll card" style="padding:0">
@@ -1136,33 +1157,33 @@
         </tr>
         <tr>
           <td class="row-label">Job этапа</td>
-          <td>Понять, решает ли сервис задачу видимости бренда в ИИ, и запустить анализ для BEANABOX</td>
-          <td>Задать запросы, по которым потом смотреть видимость и репутацию</td>
-          <td>Сохранить проект и продолжить без потери данных</td>
-          <td>Вернуться к своему проекту и первой видимости бренда</td>
-          <td>Увидеть видимость, тональность и конкурентное окружение</td>
-          <td>Разблокировать данные и перейти к видимости бренда</td>
-          <td>Запустить сбор ответов нейросетей по своим промптам</td>
-          <td>Понять, когда можно действовать и можно ли уйти со страницы</td>
-          <td>Понять, видят ли нас ИИ и как говорят о бренде</td>
-          <td>Понять, с кем нас сравнивают нейросети, и отстроиться</td>
-          <td>Уточнить описание бренда/УТП и спросить про видимость</td>
-          <td>Сравнить бренд с правильными конкурентами по продуктам, ЦА, ценам, УТП</td>
-          <td>Понять «что дальше» и при необходимости отдать доступ коллеге</td>
+          <td>Понять, решает ли&nbsp;сервис задачу видимости бренда в&nbsp;ИИ, и&nbsp;запустить анализ для&nbsp;BEANABOX</td>
+          <td>Задать запросы, по&nbsp;которым потом смотреть видимость и&nbsp;репутацию</td>
+          <td>Сохранить проект и&nbsp;продолжить без&nbsp;потери данных</td>
+          <td>Вернуться к&nbsp;своему проекту и&nbsp;первой видимости бренда</td>
+          <td>Увидеть видимость, тональность и&nbsp;конкурентное окружение</td>
+          <td>Разблокировать данные и&nbsp;перейти к&nbsp;видимости бренда</td>
+          <td>Запустить сбор ответов нейросетей по&nbsp;своим промптам</td>
+          <td>Понять, когда можно действовать и&nbsp;можно ли&nbsp;уйти со&nbsp;страницы</td>
+          <td>Понять, видят ли&nbsp;нас ИИ и&nbsp;как говорят о&nbsp;бренде</td>
+          <td>Понять, с&nbsp;кем нас сравнивают нейросети, и&nbsp;отстроиться</td>
+          <td>Уточнить описание бренда/УТП и&nbsp;спросить про&nbsp;видимость</td>
+          <td>Сравнить бренд с&nbsp;правильными конкурентами по&nbsp;продуктам, ЦА, ценам, УТП</td>
+          <td>Понять «что дальше» и&nbsp;при&nbsp;необходимости отдать доступ коллеге</td>
         </tr>
         <tr>
           <td class="row-label">Actions</td>
-          <td>Открывает ai.pixeltools.ru; заполняет бренд и деятельность; выбирает нейросети; запускает анализ</td>
+          <td>Открывает ai.pixeltools.ru; заполняет бренд и&nbsp;деятельность; выбирает нейросети; запускает анализ</td>
           <td>Редактирует промпты; создаёт проект</td>
           <td>OAuth Яндекс ID через Google; ожидание редиректа</td>
           <td>Параллельно GEO-факторы, сводка, смежные вкладки</td>
-          <td>Открывает сводку; пытается работать с фильтрами</td>
-          <td>Уходит на tools.pixelplus.ru; пробует ЮMoney; оплачивает картой 99 ₽</td>
+          <td>Открывает сводку; пытается работать с&nbsp;фильтрами</td>
+          <td>Уходит на&nbsp;tools.pixelplus.ru; пробует ЮMoney; оплачивает картой 99&nbsp;₽</td>
           <td>Нажимает «Обновить весь проект»</td>
-          <td>Смотрит прогресс ~48–51%, шапку отчёта, план шагов</td>
-          <td>Смотрит позиции/упоминания; читает тональность и ответы</td>
+          <td>Смотрит прогресс ~&nbsp;48–51%, шапку отчёта, план шагов</td>
+          <td>Смотрит позиции/упоминания; читает тональность и&nbsp;ответы</td>
           <td>Смотрит график; сверяет «конкурентов»; пытается сменить набор</td>
-          <td>Пишет вопрос про описание бренда; пытается пользоваться чатом</td>
+          <td>Пишет вопрос про&nbsp;описание бренда; пытается пользоваться чатом</td>
           <td>Выбирает конкурентов; генерирует аудит; пробует автогенерацию</td>
           <td>Рекомендации; гостевые ссылки; добавление доступа; события</td>
         </tr>
@@ -1172,11 +1193,11 @@
           <td>Экран подобранных промптов; «Создать проект»</td>
           <td>Passport Яндекса; Google account chooser</td>
           <td>/geo-factors; навигация; сводка</td>
-          <td>Сводка; баннер демо; модалка 99 ₽</td>
+          <td>Сводка; баннер демо; модалка 99&nbsp;₽</td>
           <td>card/bind; ЮMoney/ЮKassa; форма карты</td>
-          <td>Модалка лимитов (~34k)</td>
+          <td>Модалка лимитов (~&nbsp;34k)</td>
           <td>Прогресс-бар; онбординг-план</td>
-          <td>Таблица позиций и упоминаний</td>
+          <td>Таблица позиций и&nbsp;упоминаний</td>
           <td>Раздел конкурентов; барчарт</td>
           <td>/assistant; footer</td>
           <td>/audit; SWOT; степпер</td>
@@ -1186,65 +1207,65 @@
           <td class="row-label">Emotions</td>
           <td>Интерес, готовность пробовать</td>
           <td>Недооценивает вес шага («просто ключи»)</td>
-          <td>Раздражение от длинной цепочки входа</td>
-          <td>Легко отвлекается от «моих результатов»</td>
-          <td>Ожидал инсайт — видит размытые данные</td>
+          <td>Раздражение от&nbsp;длинной цепочки входа</td>
+          <td>Легко отвлекается от&nbsp;«моих результатов»</td>
+          <td>Ожидал инсайт&nbsp;— видит размытые данные</td>
           <td>Готов платить; бесит нестабильный UI кошелька</td>
-          <td>Sticker shock по лимитам</td>
+          <td>Sticker shock по&nbsp;лимитам</td>
           <td>Неопределённость, тревога закрыть вкладку</td>
-          <td>Интерес; нули без пояснения сбивают</td>
-          <td>Потеря доверия к нерелевантному набору</td>
-          <td>Ожидал переводчика данных — баг UI</td>
+          <td>Интерес; нули без&nbsp;пояснения сбивают</td>
+          <td>Потеря доверия к&nbsp;нерелевантному набору</td>
+          <td>Ожидал переводчика данных&nbsp;— баг UI</td>
           <td>Текст местами полезен, входной набор подрывает доверие</td>
           <td>Collaboration неочевидна</td>
         </tr>
         <tr>
           <td class="row-label">Friction</td>
-          <td>Не очевидна важность описания бренда/деятельности как фундамента всех настроек проекта</td>
-          <td>Не объяснено, что промпты = база автоподбора конкурентов и всей аналитики → первая польза может быть «не про задачу»</td>
+          <td>Не&nbsp;очевидна важность описания бренда/деятельности как фундамента всех настроек проекта</td>
+          <td>Не&nbsp;объяснено, что промпты = база автоподбора конкурентов и&nbsp;всей аналитики → первая польза может быть «не&nbsp;про&nbsp;задачу»</td>
           <td>Продукт → Яндекс → Google → обратно</td>
-          <td>«Энциклопедия GEO» вместо линии бренда в ИИ</td>
-          <td>Первая польза не выдана; шаг 1 плана = оплата</td>
+          <td>«Энциклопедия GEO» вместо линии бренда в&nbsp;ИИ</td>
+          <td>Первая польза не&nbsp;выдана; шаг 1 плана = оплата</td>
           <td>Кнопка ЮMoney пропала (частный случай); оплата картой; автосписания</td>
-          <td>Неясна цена первого ответа на Job</td>
+          <td>Неясна цена первого ответа на&nbsp;Job</td>
           <td>Нет ETA; нет «можно закрыть»; CTA опережает данные</td>
-          <td>«Что значит 0%?»; нет моста к действию</td>
-          <td>Не те конкуренты; нельзя задать своих</td>
-          <td>Footer поверх чата (возможен локальный баг; не first value)</td>
+          <td>«Что значит 0%?»; нет моста к&nbsp;действию</td>
+          <td>Не&nbsp;те конкуренты; нельзя задать своих</td>
+          <td>Footer поверх чата (возможен локальный баг; не&nbsp;first value)</td>
           <td>Неясно «Оцените…»; автогенерация непрозрачна</td>
-          <td>«Пользователь не найден» без правила про регистрацию</td>
+          <td>«Пользователь не&nbsp;найден» без&nbsp;правила про&nbsp;регистрацию</td>
         </tr>
         <tr>
           <td class="row-label">Opportunity</td>
-          <td>Держать value prop в терминах бренда/репутации/УТП</td>
-          <td>Пресеты под видимость/репутацию/УТП; предупреждение перед create</td>
+          <td>Держать value prop в&nbsp;терминах бренда/репутации/УТП</td>
+          <td>Пресеты под&nbsp;видимость/репутацию/УТП; предупреждение перед create</td>
           <td>Упростить вход; прогресс «сохраняем проект»</td>
-          <td>Deep-link в созданный проект после логина</td>
-          <td>First Look / preview до полного trial</td>
-          <td>Оплата — вне фокуса тестового; note в бэклоге</td>
+          <td>Deep-link в&nbsp;созданный проект после логина</td>
+          <td>First Look / preview до&nbsp;полного trial</td>
+          <td>Оплата&nbsp;— вне фокуса тестового; note в&nbsp;бэклоге</td>
           <td>Safe defaults первого прогона</td>
           <td>ETA, «можно закрыть», уведомления</td>
           <td>Insight-слой + 1–2 CTA</td>
           <td>Ручной/подтверждённый список конкурентов</td>
-          <td>Низкий приоритет; проверить на других браузерах</td>
-          <td>Аудит только по подтверждённым конкурентам</td>
-          <td>Invite-flow с копирайтом; явный next step</td>
+          <td>Низкий приоритет; проверить на&nbsp;других браузерах</td>
+          <td>Аудит только по&nbsp;подтверждённым конкурентам</td>
+          <td>Invite-flow с&nbsp;копирайтом; явный next step</td>
         </tr>
         <tr>
           <td class="row-label">Скрин</td>
-          <td><img class="thumb" src="cjm_screens/00_landing_form.jpg" alt="Этап 0" data-full="cjm_screens/00_landing_form.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/01_prompts_create.jpg" alt="Этап 1" data-full="cjm_screens/01_prompts_create.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/02_auth_yandex_google.jpg" alt="Этап 2" data-full="cjm_screens/02_auth_yandex_google.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/03_geo_after_login.jpg" alt="Этап 3" data-full="cjm_screens/03_geo_after_login.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/04_summary_paywall.jpg" alt="Этап 4" data-full="cjm_screens/04_summary_paywall.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/05_payment_card_bind.jpg" alt="Этап 5" data-full="cjm_screens/05_payment_card_bind.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/06_limits_update_modal.jpg" alt="Этап 6" data-full="cjm_screens/06_limits_update_modal.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/07_waiting_progress.jpg" alt="Этап 7" data-full="cjm_screens/07_waiting_progress.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/08_positions_mentions.jpg" alt="Этап 8" data-full="cjm_screens/08_positions_mentions.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/09_competitors.jpg" alt="Этап 9" data-full="cjm_screens/09_competitors.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/10_assistant_footer.jpg" alt="Этап 10" data-full="cjm_screens/10_assistant_footer.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/11_audit_swot.jpg" alt="Этап 11" data-full="cjm_screens/11_audit_swot.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
-          <td><img class="thumb" src="cjm_screens/12_access_settings.jpg" alt="Этап 12" data-full="cjm_screens/12_access_settings.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/00_landing_form.jpg" alt="Этап 0" data-full="cjm_screens/00_landing_form.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/01_prompts_create.jpg" alt="Этап 1" data-full="cjm_screens/01_prompts_create.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/02_auth_yandex_google.jpg" alt="Этап 2" data-full="cjm_screens/02_auth_yandex_google.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/03_geo_after_login.jpg" alt="Этап 3" data-full="cjm_screens/03_geo_after_login.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/04_summary_paywall.jpg" alt="Этап 4" data-full="cjm_screens/04_summary_paywall.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/05_payment_card_bind.jpg" alt="Этап 5" data-full="cjm_screens/05_payment_card_bind.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/06_limits_update_modal.jpg" alt="Этап 6" data-full="cjm_screens/06_limits_update_modal.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/07_waiting_progress.jpg" alt="Этап 7" data-full="cjm_screens/07_waiting_progress.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/08_positions_mentions.jpg" alt="Этап 8" data-full="cjm_screens/08_positions_mentions.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/09_competitors.jpg" alt="Этап 9" data-full="cjm_screens/09_competitors.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/10_assistant_footer.jpg" alt="Этап 10" data-full="cjm_screens/10_assistant_footer.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/11_audit_swot.jpg" alt="Этап 11" data-full="cjm_screens/11_audit_swot.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/12_access_settings.jpg" alt="Этап 12" data-full="cjm_screens/12_access_settings.jpg"/><div class="thumb-hint">клик&nbsp;— увеличить</div></td>
         </tr>
       </tbody>
     </table>
@@ -1253,8 +1274,8 @@
 
   <h2 id="funnel">2. Карта блокеров на воронке до первой пользы</h2>
   <p class="meta">
-    Воронка сжата до пути <strong>вход → создание проекта → первая польза</strong>
-    (видимость / репутация / отстройка). Лаймом выделен выбранный фокус улучшения.
+    Воронка сжата до&nbsp;пути <strong>вход → создание проекта → первая польза</strong>
+    (видимость / репутация / отстройка). Лаймом выделен выбранный фокус улучшения
   </p>
 
   <div class="funnel" aria-label="Карта блокеров на воронке">
@@ -1270,30 +1291,30 @@
     </div>
     <div class="funnel-blockers">
       <div class="fb-col">
-        <div class="fb">Роль описания неочевидна<span class="fb-rice">RICE 9.6 · №4</span></div>
+        <div class="fb">Роль описания неочевидна<span class="fb-rice">RICE 9.6 · №&nbsp;4</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb is-pick">Не объяснена цепочка «промпты → автоконкуренты / аналитика»<span class="fb-rice">RICE 12.2 · №1 · выбор</span></div>
+        <div class="fb is-pick">Не&nbsp;объяснена цепочка «промпты → автоконкуренты / аналитика»<span class="fb-rice">RICE 12.2 · №&nbsp;1 · выбор</span></div>
       </div>
       <div class="fb-col">
         <div class="fb is-low">Длинная цепочка входа<span class="fb-rice">вне топа RICE</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb">Paywall до инсайта<span class="fb-rice">RICE 8.0 · №6</span></div>
-        <div class="fb is-low">ЮMoney пропала<span class="fb-rice">RICE 2.5 · №12</span></div>
+        <div class="fb">Paywall до&nbsp;инсайта<span class="fb-rice">RICE 8.0 · №&nbsp;6</span></div>
+        <div class="fb is-low">ЮMoney пропала<span class="fb-rice">RICE 2.5 · №&nbsp;12</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb">Шок лимитов ~34k<span class="fb-rice">RICE 9.0 · №5</span></div>
+        <div class="fb">Шок лимитов ~&nbsp;34k<span class="fb-rice">RICE 9.0 · №&nbsp;5</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb">Нет ETA / «можно закрыть»<span class="fb-rice">RICE 10.8 · №2</span></div>
-        <div class="fb">Шум онбординг-плана<span class="fb-rice">RICE 6.4 · №7</span></div>
+        <div class="fb">Нет ETA / «можно закрыть»<span class="fb-rice">RICE 10.8 · №&nbsp;2</span></div>
+        <div class="fb">Шум онбординг-плана<span class="fb-rice">RICE 6.4 · №&nbsp;7</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb">0% без интерпретации<span class="fb-rice">RICE 5.6 · №8</span></div>
+        <div class="fb">0% без&nbsp;интерпретации<span class="fb-rice">RICE 5.6 · №&nbsp;8</span></div>
       </div>
       <div class="fb-col">
-        <div class="fb">Не те конкуренты<span class="fb-rice">RICE 10.2 · №3 · следствие №1</span></div>
+        <div class="fb">Не&nbsp;те конкуренты<span class="fb-rice">RICE 10.2 · №&nbsp;3 · следствие №&nbsp;1</span></div>
       </div>
     </div>
     <div class="funnel-legend">
@@ -1306,9 +1327,9 @@
 
   <h2 id="blockers">3. Блокеры и приоритеты (RICE)</h2>
   <p class="meta">
-    Блокеры сформулированы как <strong>что / где / когда</strong> и отсортированы по RICE:
+    Блокеры сформулированы как <strong>что / где / когда</strong> и&nbsp;отсортированы по&nbsp;RICE:
     <strong>(Reach × Impact × Confidence) / Effort</strong>.
-    Чем выше балл — тем раньше стоит чинить на пути к первой пользе.
+    Чем выше балл&nbsp;— тем раньше стоит чинить на&nbsp;пути к&nbsp;первой пользе
   </p>
 
   <div class="blockers-wrap card" style="padding:0">
@@ -1329,9 +1350,9 @@
                   <tbody>
         <tr class="is-pick">
           <td class="num">1</td>
-          <td class="name">Не объяснена цепочка «промпты → автоконкуренты/аналитика» на экране подобранных промптов перед «Создать проект»</td>
-          <td><span class="type-tag">Продукт · старт и качество данных</span></td>
-          <td class="jtbd"><strong>Этап 1 Job:</strong> задать запросы для видимости и репутации. <br/><em>Суть:</em> пользователь правит или принимает промпты «на глаз», не видя цепи промпты → ответы нейросетей → видимость/тональность → автоподбор конкурентов → аудит/УТП. Ошибка на старте системно портит первую пользу по сквозным Jobs «конкуренты» и «УТП»</td>
+          <td class="name">Не&nbsp;объяснена цепочка «промпты → автоконкуренты/аналитика» на&nbsp;экране подобранных промптов перед «Создать проект»</td>
+          <td><span class="type-tag">Продукт · старт и&nbsp;качество данных</span></td>
+          <td class="jtbd"><strong>Этап 1 Job:</strong> задать запросы для&nbsp;видимости и&nbsp;репутации. <br/><em>Суть:</em> пользователь правит или&nbsp;принимает промпты «на&nbsp;глаз», не&nbsp;видя цепи промпты → ответы нейросетей → видимость/тональность → автоподбор конкурентов → аудит/УТП. Ошибка на&nbsp;старте системно портит первую пользу по&nbsp;сквозным Jobs «конкуренты» и&nbsp;«УТП»</td>
           <td class="metric">9</td>
           <td class="metric">3</td>
           <td class="metric">0.90</td>
@@ -1340,9 +1361,9 @@
         </tr>
         <tr>
           <td class="num">2</td>
-          <td class="name">Нет ETA и правила «можно закрыть вкладку» на сводке проекта во время первого анализа</td>
+          <td class="name">Нет ETA и&nbsp;правила «можно закрыть вкладку» на&nbsp;сводке проекта во&nbsp;время первого анализа</td>
           <td><span class="type-tag">Продукт · ожидание</span></td>
-          <td class="jtbd"><strong>Этап 7 Job:</strong> понять, когда можно действовать. Откладывает aha по сквозному Job «видимость»; риск ухода до первой пользы</td>
+          <td class="jtbd"><strong>Этап 7 Job:</strong> понять, когда можно действовать. Откладывает aha по&nbsp;сквозному Job «видимость»; риск ухода до&nbsp;первой пользы</td>
           <td class="metric">9</td>
           <td class="metric">2</td>
           <td class="metric">0.90</td>
@@ -1351,9 +1372,9 @@
         </tr>
         <tr>
           <td class="num">3</td>
-          <td class="name">Нерелевантные конкуренты и нельзя задать своих в разделах конкурентов/аудита после первых данных</td>
+          <td class="name">Нерелевантные конкуренты и&nbsp;нельзя задать своих в&nbsp;разделах конкурентов/аудита после первых данных</td>
           <td><span class="type-tag">Продукт · качество данных</span></td>
-          <td class="jtbd"><strong>Этапы 9–11 Job:</strong> отстроиться и усилить УТП. Прямо бьёт по сквозным Jobs «отстройка» и «УТП»; часто следствие неверных промптов/описания на старте</td>
+          <td class="jtbd"><strong>Этапы 9–11 Job:</strong> отстроиться и&nbsp;усилить УТП. Прямо бьёт по&nbsp;сквозным Jobs «отстройка» и&nbsp;«УТП»; часто следствие неверных промптов/описания на&nbsp;старте</td>
           <td class="metric">8</td>
           <td class="metric">3</td>
           <td class="metric">0.85</td>
@@ -1362,9 +1383,9 @@
         </tr>
         <tr>
           <td class="num">4</td>
-          <td class="name">Не очевидна роль описания бренда и видов деятельности как фундамента настроек на форме до создания проекта</td>
+          <td class="name">Не&nbsp;очевидна роль описания бренда и&nbsp;видов деятельности как фундамента настроек на&nbsp;форме до&nbsp;создания проекта</td>
           <td><span class="type-tag">Продукт · онбординг</span></td>
-          <td class="jtbd"><strong>Этап 0–1 Job:</strong> корректно задать контекст проекта до создания. <br/><em>Суть:</em> поля выглядят как анкета, а не фундамент. От них зависят промпты, релевантность анализа и дальнейшие настройки. Неточное описание → первая польза по «видимости бренда» считается по неверной нише</td>
+          <td class="jtbd"><strong>Этап 0–1 Job:</strong> корректно задать контекст проекта до&nbsp;создания. <br/><em>Суть:</em> поля выглядят как анкета, а&nbsp;не&nbsp;фундамент. От&nbsp;них зависят промпты, релевантность анализа и&nbsp;дальнейшие настройки. Неточное описание → первая польза по&nbsp;«видимости бренда» считается по&nbsp;неверной нише</td>
           <td class="metric">9</td>
           <td class="metric">2.5</td>
           <td class="metric">0.85</td>
@@ -1373,9 +1394,9 @@
         </tr>
         <tr>
           <td class="num">5</td>
-          <td class="name">Модалка «Обновить проект» предлагает до десятков тысяч лимитов в кабинете сразу после оплаты</td>
+          <td class="name">Модалка «Обновить проект» предлагает до&nbsp;десятков тысяч лимитов в&nbsp;кабинете сразу после оплаты</td>
           <td><span class="type-tag">Продукт · упаковка лимитов</span></td>
-          <td class="jtbd"><strong>Этап 6 Job:</strong> запустить сбор ответов. Пугает до первого замера видимости</td>
+          <td class="jtbd"><strong>Этап 6 Job:</strong> запустить сбор ответов. Пугает до&nbsp;первого замера видимости</td>
           <td class="metric">9</td>
           <td class="metric">2.5</td>
           <td class="metric">0.80</td>
@@ -1386,7 +1407,7 @@
           <td class="num">6</td>
           <td class="name">Данные сводки закрыты модалкой paywall на /summary сразу после создания первого проекта</td>
           <td><span class="type-tag">Продукт · монетизация</span></td>
-          <td class="jtbd"><strong>Этап 4 Job:</strong> увидеть видимость/тональность. Блокирует первую пользу до платежа. Для юрлиц paywall часто терпим, если уже видна ценность; здесь важен как препятствие на пути к результату, а не как тема оплаты сама по себе</td>
+          <td class="jtbd"><strong>Этап 4 Job:</strong> увидеть видимость/тональность. Блокирует первую пользу до&nbsp;платежа. Для&nbsp;юрлиц paywall часто терпим, если уже видна ценность; здесь важен как препятствие на&nbsp;пути к&nbsp;результату, а&nbsp;не&nbsp;как тема оплаты сама по&nbsp;себе</td>
           <td class="metric">10</td>
           <td class="metric">3</td>
           <td class="metric">0.80</td>
@@ -1395,9 +1416,9 @@
         </tr>
         <tr>
           <td class="num">7</td>
-          <td class="name">План онбординга шумит текстом и опережает готовность данных на сводке во время ожидания/первых результатов</td>
+          <td class="name">План онбординга шумит текстом и&nbsp;опережает готовность данных на&nbsp;сводке во&nbsp;время ожидания/первых результатов</td>
           <td><span class="type-tag">Продукт · онбординг</span></td>
-          <td class="jtbd"><strong>Этапы 6–8 Job:</strong> дождаться и прочитать видимость. Отвлекает от сквозного Job «видимость / репутация»</td>
+          <td class="jtbd"><strong>Этапы 6–8 Job:</strong> дождаться и&nbsp;прочитать видимость. Отвлекает от&nbsp;сквозного Job «видимость / репутация»</td>
           <td class="metric">8</td>
           <td class="metric">1.5</td>
           <td class="metric">0.80</td>
@@ -1406,9 +1427,9 @@
         </tr>
         <tr>
           <td class="num">8</td>
-          <td class="name">Метрики 0%/прочерки без интерпретации в «Позициях и упоминаниях» в момент первого aha</td>
+          <td class="name">Метрики 0%/прочерки без&nbsp;интерпретации в&nbsp;«Позициях и&nbsp;упоминаниях» в&nbsp;момент первого aha</td>
           <td><span class="type-tag">Продукт · слой инсайта</span></td>
-          <td class="jtbd"><strong>Этап 8 Job:</strong> понять, видят ли нас ИИ. Без интерпретации aha по «видимости» и «репутации» может не случиться</td>
+          <td class="jtbd"><strong>Этап 8 Job:</strong> понять, видят ли&nbsp;нас ИИ. Без&nbsp;интерпретации aha по&nbsp;«видимости» и&nbsp;«репутации» может не&nbsp;случиться</td>
           <td class="metric">8</td>
           <td class="metric">2.5</td>
           <td class="metric">0.70</td>
@@ -1417,9 +1438,9 @@
         </tr>
         <tr>
           <td class="num">9</td>
-          <td class="name">Непрозрачные «Оцените…», автогенерация и шаги плана на /audit после первых данных</td>
+          <td class="name">Непрозрачные «Оцените…», автогенерация и&nbsp;шаги плана на /audit после первых данных</td>
           <td><span class="type-tag">Продукт · UX шагов</span></td>
-          <td class="jtbd"><strong>Этап 11 Job:</strong> сравнить бренд и усилить УТП. Затрудняет план по сквозному Job «УТП» после первой пользы</td>
+          <td class="jtbd"><strong>Этап 11 Job:</strong> сравнить бренд и&nbsp;усилить УТП. Затрудняет план по&nbsp;сквозному Job «УТП» после первой пользы</td>
           <td class="metric">6</td>
           <td class="metric">1</td>
           <td class="metric">0.80</td>
@@ -1428,7 +1449,7 @@
         </tr>
         <tr>
           <td class="num">10</td>
-          <td class="name">Ошибка «пользователь не найден» в настройках доступа проекта при попытке добавить коллегу</td>
+          <td class="name">Ошибка «пользователь не&nbsp;найден» в&nbsp;настройках доступа проекта при&nbsp;попытке добавить коллегу</td>
           <td><span class="type-tag">Продукт · совместный доступ</span></td>
           <td class="jtbd"><strong>Этап 12 Job:</strong> отдать доступ коллеге. Вне пути первой пользы</td>
           <td class="metric">4</td>
@@ -1439,9 +1460,9 @@
         </tr>
         <tr>
           <td class="num">11</td>
-          <td class="name">Мелкий текст про автосписания и countdown на экране оплаты 99 ₽ (card/bind) в момент платежа</td>
+          <td class="name">Мелкий текст про&nbsp;автосписания и&nbsp;countdown на&nbsp;экране оплаты 99&nbsp;₽ (card/bind) в&nbsp;момент платежа</td>
           <td><span class="type-tag">Продукт · тексты доверия</span></td>
-          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. Второстепенен относительно пути к первой пользе; влияет на доверие в момент оплаты</td>
+          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. Второстепенен относительно пути к&nbsp;первой пользе; влияет на&nbsp;доверие в&nbsp;момент оплаты</td>
           <td class="metric">5</td>
           <td class="metric">1</td>
           <td class="metric">0.55</td>
@@ -1450,9 +1471,9 @@
         </tr>
         <tr>
           <td class="num">12</td>
-          <td class="name">Кнопка списания ЮMoney пропала на tools.pixelplus.ru/card/bind в момент оплаты trial 99 ₽</td>
+          <td class="name">Кнопка списания ЮMoney пропала на&nbsp;tools.pixelplus.ru/card/bind в&nbsp;момент оплаты trial 99&nbsp;₽</td>
           <td><span class="type-tag">Внешний сервис · платежи</span></td>
-          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. <br/><em>Суть:</em> в прохождении кнопка кошелька пропала; оплата затем прошла картой. Частный случай, низкий приоритет относительно пути к первой пользе</td>
+          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. <br/><em>Суть:</em> в&nbsp;прохождении кнопка кошелька пропала; оплата затем прошла картой. Частный случай, низкий приоритет относительно пути к&nbsp;первой пользе</td>
           <td class="metric">3</td>
           <td class="metric">1.5</td>
           <td class="metric">0.55</td>
@@ -1461,9 +1482,9 @@
         </tr>
         <tr>
           <td class="num">13</td>
-          <td class="name">Чат ИИ-помощника перекрыт footer на /assistant при уточнении бренда/УТП</td>
+          <td class="name">Чат ИИ-помощника перекрыт footer на /assistant при&nbsp;уточнении бренда/УТП</td>
           <td><span class="type-tag">Баг UI · локальный кейс</span></td>
-          <td class="jtbd"><strong>Этап 10 Job:</strong> уточнить описание бренда/УТП. Не на критическом пути к первой пользе. Возможно, особенность конкретного браузера; низкий охват и уверенность</td>
+          <td class="jtbd"><strong>Этап 10 Job:</strong> уточнить описание бренда/УТП. Не&nbsp;на&nbsp;критическом пути к&nbsp;первой пользе. Возможно, особенность конкретного браузера; низкий охват и&nbsp;уверенность</td>
           <td class="metric">2</td>
           <td class="metric">0.5</td>
           <td class="metric">0.40</td>
@@ -1476,38 +1497,38 @@
 
   <div class="rice-box">
     <p><strong>Шкалы:</strong>
-      Reach — 1–10 (10 = все новые пользователи);
-      Impact — 0.25–3 (3 = блокирует или системно искажает первую пользу);
-      Confidence — 0.5–1.0;
-      Effort — 0.5–5 (5 = максимальная сложность в person-weeks).
+      Reach&nbsp;— 1–10 (10 = все новые пользователи);
+      Impact&nbsp;— 0.25–3 (3 = блокирует или&nbsp;системно искажает первую пользу);
+      Confidence&nbsp;— 0.5–1.0;
+      Effort&nbsp;— 0.5–5 (5 = максимальная сложность в&nbsp;person-weeks)
     </p>
-    <p><strong>Пример расчёта блокера №1:</strong>
+    <p><strong>Пример расчёта блокера №&nbsp;1:</strong>
       Reach 9 (почти все пользователи проходят экран промптов)
-      × Impact 3 (без понимания цепочки первая польза искажена)
-      × Confidence 0.9 (наблюдение с экрана в одном прохождении; требует валидации на сегменте)
+      × Impact 3 (без&nbsp;понимания цепочки первая польза искажена)
+      × Confidence 0.9 (наблюдение с&nbsp;экрана в&nbsp;одном прохождении; требует валидации на&nbsp;сегменте)
       / Effort 2 (полный to-be: цепочка, тексты, счётчик, состояния)
       = <strong>12.2</strong>.
     </p>
     <p>
-      <strong>Effort и план Б:</strong> оценка 2 person-weeks — ориентир на полный объём to-be (4 шага, адаптив, новые стейты).
-      Разработка часто пессимизирует сроки. Если визуальная цепочка не влезает в 1 спринт —
+      <strong>Effort и&nbsp;план Б:</strong> оценка 2&nbsp;person-weeks&nbsp;— ориентир на&nbsp;полный объём to-be (4 шага, адаптив, новые стейты).
+      Разработка часто пессимизирует сроки. Если визуальная цепочка не&nbsp;влезает в&nbsp;1 спринт —
       <em>ультра-MVP (Effort ≈ 0.5):</em> только новый текст info-alert + предупреждение перед «Создать проект»
-      (без схемы из 4 шагов и без новых состояний длинного списка). RICE при E=0.5 ≈ 48.6 — приоритет ещё выше, объём меньше.
+      (без&nbsp;схемы из&nbsp;4 шагов и&nbsp;без&nbsp;новых состояний длинного списка). RICE при&nbsp;E=0.5 ≈ 48.6&nbsp;— приоритет ещё выше, объём меньше.
     </p>
   </div>
 
 
   <h2 id="choice">4. Почему это одно улучшение</h2>
   <p class="meta">
-    Согласованы шкалы и цифры RICE/ICE. Ниже — обоснование выбора №1 по структуре задания.
-    <span class="tag-obs">Наблюдение</span> — факт с экрана в одном прохождении.
-    <span class="tag-hyp">Гипотеза</span> — предположение о сегменте, требует проверки.
+    Согласованы шкалы и&nbsp;цифры RICE/ICE. Ниже&nbsp;— обоснование выбора №&nbsp;1 по&nbsp;структуре задания.
+    <span class="tag-obs">Наблюдение</span>&nbsp;— факт с&nbsp;экрана в&nbsp;одном прохождении.
+    <span class="tag-hyp">Гипотеза</span>&nbsp;— предположение о&nbsp;сегменте, требует проверки.
   </p>
 
   <div class="choice">
     <div class="choice-pick">
       <p class="label">Выбранное улучшение</p>
-      <h3>Объяснить цепочку «промпты → автоконкуренты / аналитика» на экране подобранных промптов перед «Создать проект»</h3>
+      <h3>Объяснить цепочку «промпты → автоконкуренты / аналитика» на&nbsp;экране подобранных промптов перед «Создать проект»</h3>
       <p class="rice-line">RICE 12.2 · Reach 9 · Impact 3 · Confidence 0.90 · Effort 2 (план Б: E≈0.5)</p>
     </div>
 
@@ -1515,10 +1536,10 @@
       <div class="choice-item">
         <h4>Проблема</h4>
         <p>
-          На шаге <strong>Setup — промпты</strong> (этап 1) пользователь правит или принимает список запросов,
-          не понимая, что эти промпты задают не только «что измерить», но и основу автоподбора конкурентов
-          и всей последующей аналитики. Job этапа — задать запросы для видимости и репутации — формально выполняется,
-          но без связи с последствиями шага.
+          На&nbsp;шаге <strong>Setup&nbsp;— промпты</strong> (этап 1) пользователь правит или&nbsp;принимает список запросов,
+          не&nbsp;понимая, что эти промпты задают не&nbsp;только «что измерить», но&nbsp;и&nbsp;основу автоподбора конкурентов
+          и&nbsp;всей последующей аналитики. Job этапа&nbsp;— задать запросы для&nbsp;видимости и&nbsp;репутации&nbsp;— формально выполняется,
+          но&nbsp;без&nbsp;связи с&nbsp;последствиями шага.
         </p>
       </div>
 
@@ -1526,10 +1547,10 @@
         <h4>Основание</h4>
         <p>
           <span class="tag-obs">Наблюдение</span>
-          На экране подобранных промптов перед «Создать проект» нет явного объяснения цепочки
+          На&nbsp;экране подобранных промптов перед «Создать проект» нет явного объяснения цепочки
           промпты → ответы нейросетей → видимость/тональность → автоконкуренты → аудит/УТП.
-          Позже, уже после оплаты и ожидания, в разделе конкурентов появились нерелевантные бренды
-          (маркетплейсы / не ниша BEANABOX), а задать своих конкурентов было нельзя.
+          Позже, уже после оплаты и&nbsp;ожидания, в&nbsp;разделе конкурентов появились нерелевантные бренды
+          (маркетплейсы / не&nbsp;ниша BEANABOX), а&nbsp;задать своих конкурентов было нельзя.
         </p>
         <div class="choice-shot">
           <img class="thumb" src="cjm_screens/01_prompts_create.jpg" alt="Экран подобранных промптов перед Создать проект" data-full="cjm_screens/01_prompts_create.jpg"/>
@@ -1545,50 +1566,51 @@
         <h4>Последствие</h4>
         <p>
           <span class="tag-obs">Наблюдение</span>
-          Первая польза по отстройке и УТП приходит «кривой»: цифры и аудит считаются вокруг чужого конкурентного поля.
-          Доверие к отчёту падает именно в момент, когда сервис должен доказать ценность.
+          Первая польза по&nbsp;отстройке и&nbsp;УТП приходит «кривой»: цифры и&nbsp;аудит считаются вокруг чужого конкурентного поля.
+          Доверие к&nbsp;отчёту падает именно в&nbsp;момент, когда сервис должен доказать ценность
         </p>
         <p style="margin-top:8px">
           <span class="tag-hyp">Гипотеза</span>
-          Часть пользователей сегмента B2B (как PM BEANABOX) уйдёт или не продлит trial, решив, что продукт
-          «не про их нишу», хотя корень — входные промпты, а не модель целиком.
+          Часть пользователей сегмента B2B (как PM BEANABOX) уйдёт или&nbsp;не&nbsp;продлит trial, решив, что продукт
+          «не&nbsp;про&nbsp;их нишу», хотя корень&nbsp;— входные промпты, а&nbsp;не&nbsp;модель целиком
         </p>
       </div>
 
       <div class="choice-item">
-        <h4>Приоритет</h4>
-        <p>Начинаем с этого, а не с других сильных блокеров, потому что:</p>
+        <h4>Почему берём это в&nbsp;работу первым</h4>
+        <p>Начинаем с&nbsp;этого экрана, а&nbsp;не&nbsp;с&nbsp;других сильных блокеров, потому что:</p>
         <ul>
-          <li><strong>Максимальный RICE (12.2)</strong> при согласованных шкалах — выше ожидания (10.8) и «не тех конкурентов» (10.2).</li>
-          <li><strong>Корневая причина:</strong> блокер №3 (нерелевантные конкуренты) часто следствие ошибки на этапе 1; чинить только ручной список конкурентов — лечить симптом.</li>
-          <li><strong>Почему не Paywall первым (RICE 8.0), хотя он режет 100% бесплатных:</strong> снимать Paywall или давать Freemium до починки релевантности выдачи — значит сжигать трафик. Пользователь увидит бесплатный, но «кривой» отчёт по чужим конкурентам и уйдёт навсегда с выводом «продукт не про нас». Сначала чиним Core Value (рамка промптов → данные), потом расширяем воронку и монетизацию.</li>
-          <li><strong>Лимиты и ETA</strong> важны после Create, но не спасают, если входные данные задают чужой рынок.</li>
-          <li><strong>ЮMoney / footer</strong> — частный или локальный кейс, вне ставки на create → first value.</li>
+          <li><strong>Самый высокий балл RICE (12.2)</strong> при&nbsp;согласованных шкалах&nbsp;— выше «размытого ожидания» (10.8) и&nbsp;«не&nbsp;тех конкурентов» (10.2)</li>
+          <li><strong>Корень проблемы:</strong> блокер №&nbsp;3 (чужие конкуренты в&nbsp;отчёте) часто рождается уже на&nbsp;этапе&nbsp;1. Править только ручной список конкурентов&nbsp;— лечить симптом, а&nbsp;не&nbsp;причину</li>
+          <li><strong>Почему не&nbsp;экран оплаты первым (RICE 8.0), хотя он останавливает всех бесплатных:</strong> убрать оплату или&nbsp;открыть отчёт бесплатно до&nbsp;починки релевантности&nbsp;— значит зря тратить входящих. Человек увидит бесплатный, но&nbsp;«кривой» отчёт по&nbsp;чужим конкурентам и&nbsp;уйдёт с&nbsp;выводом «продукт не&nbsp;про&nbsp;нас». Сначала чиним первую пользу (понятная рамка промптов → данные про&nbsp;свой рынок), потом расширяем доступ и&nbsp;оплату</li>
+          <li><strong>Лимиты и&nbsp;срок ожидания отчёта</strong> важны после создания проекта, но&nbsp;не&nbsp;спасают, если на&nbsp;входе задан чужой рынок</li>
+          <li><strong>ЮMoney и&nbsp;подвал сайта в&nbsp;чате</strong>&nbsp;— частный или&nbsp;локальный сбой, не&nbsp;ставка на&nbsp;путь «создание проекта → первая польза»</li>
         </ul>
       </div>
 
       <div class="choice-item">
-        <h4>Ожидаемый эффект и проверка</h4>
-        <p>После улучшения пользователь на экране промптов понимает последствия списка запросов и может скорректировать их под видимость / репутацию / нишу до Create.</p>
+        <h4>Какой эффект ждём и&nbsp;как проверим</h4>
+        <p>После улучшения человек на&nbsp;экране промптов понимает, к&nbsp;чему ведёт список запросов, и&nbsp;может поправить его под&nbsp;видимость, репутацию и&nbsp;нишу <em>до</em> нажатия «Создать проект»</p>
         <ul>
-          <li><strong>Бизнес-эффект (гипотеза, без выдуманных baseline):</strong> рост Activation Rate — конверсия из регистрации / Create в успешный просмотр релевантного аудита или раздела конкурентов; снижение оттока на Paywall / Trial, потому что ценность отчёта ближе к бизнес-задаче клиента. Цифры «до» не задаём — внутренних данных нет; направление метрик фиксируем заранее.</li>
-          <li><strong>Продуктовые сигналы:</strong> доля проектов с правкой промптов до Create; доля «своих» конкурентов в автоподборе; меньше отказов «не те конкуренты».</li>
-          <li><strong>Качество:</strong> коридорный тест 5–7 человек сегмента — пользователь может пересказать связь «промпты → конкуренты / аналитика» без подсказки.</li>
+          <li><strong>Для бизнеса (гипотеза, без&nbsp;выдуманных цифр «до»):</strong> больше людей после регистрации и&nbsp;создания проекта доходят до&nbsp;осмысленного аудита или&nbsp;раздела конкурентов «про&nbsp;себя»; меньше уходят на&nbsp;экране оплаты и&nbsp;пробного платежа, потому что отчёт ближе к&nbsp;их задаче. Исходных цифр у&nbsp;нас нет&nbsp;— заранее фиксируем только направление: «доля дошедших до&nbsp;пользы растёт, доля уходов на&nbsp;оплате падает»</li>
+          <li><strong>Сигналы в&nbsp;продукте:</strong> чаще правят промпты до&nbsp;создания проекта; в&nbsp;автоподборе больше «своих» конкурентов; реже звучит «не&nbsp;те конкуренты»</li>
+          <li><strong>Проверка качества:</strong> короткий разговор с&nbsp;5–7&nbsp;людьми из&nbsp;сегмента&nbsp;— человек без&nbsp;подсказки может объяснить связь «промпты → конкуренты и&nbsp;аналитика»</li>
         </ul>
       </div>
 
       <div class="choice-item">
-        <h4>Что проверить в CustDev (одно прохождение ≠ исследование)</h4>
+        <h4>Что уточнить в&nbsp;разговорах с&nbsp;клиентами</h4>
+        <p style="margin:0 0 8px;color:var(--muted);font-size:.9rem">Одно своё прохождение сервиса&nbsp;— ещё не&nbsp;исследование. Ниже&nbsp;— что проверить в&nbsp;интервью.</p>
         <p>
-          <span class="tag-hyp">Гипотеза для интервью</span>
-          PM / маркетолог нишевого B2B (как BEANABOX) на старте воспринимает промпты как «ключи для отчёта»,
-          а не как рамку конкурентного поля — и поэтому не инвестирует время в правку до Create.
+          <span class="tag-hyp">Гипотеза для&nbsp;интервью</span>
+          продакт или&nbsp;маркетолог нишевого бренда для&nbsp;бизнеса (как BEANABOX) на&nbsp;старте воспринимает промпты как «ключи, чтобы отчёт собрался»,
+          а&nbsp;не&nbsp;как рамку, по&nbsp;которой система выбирает конкурентное поле&nbsp;— и&nbsp;поэтому не&nbsp;тратит время на&nbsp;правку списка до&nbsp;создания проекта
         </p>
-        <p style="margin-top:8px">Спросить у представителя сегмента:</p>
+        <p style="margin-top:8px">Спросить у&nbsp;человека из&nbsp;сегмента:</p>
         <ul>
-          <li>«Когда вы задаёте запросы к нейросетям, что для вас важнее в первой сессии — видимость бренда, тональность или список конкурентов?»</li>
-          <li>«Если бы система сказала, что от этих промптов зависят автоконкуренты и УТП-аудит — что бы вы изменили в списке до создания проекта?»</li>
-          <li>«В каком случае вы готовы платить trial, а в каком решите, что сервис „не про вашу нишу“?»</li>
+          <li>«Когда вы задаёте запросы к&nbsp;нейросетям, что для&nbsp;вас важнее в&nbsp;первой сессии&nbsp;— видят&nbsp;ли бренд, как о&nbsp;нём говорят, или&nbsp;кто рядом в&nbsp;ответах как конкурент?»</li>
+          <li>«Если&nbsp;бы система явно сказала, что от&nbsp;этих промптов зависят автоподбор конкурентов и&nbsp;разбор УТП&nbsp;— что&nbsp;бы вы изменили в&nbsp;списке до&nbsp;создания проекта?»</li>
+          <li>«В&nbsp;каком случае вы готовы оплатить пробный доступ, а&nbsp;в&nbsp;каком решите, что сервис „не&nbsp;про&nbsp;вашу нишу“?»</li>
         </ul>
       </div>
     </div>
@@ -1597,78 +1619,78 @@
 
   <h2 id="tz">5. ТЗ в backlog + прототип</h2>
   <p class="meta">
-    Одна задача для разработки по выбранному улучшению.
-    Прототип собран на токенах <a href="https://disk.yandex.ru/d/x5dlITdq4gUQMw" target="_blank" rel="noopener">UI Kit Пиксель Плюс</a>
-    и визуально опирается на экран «Подобранные промпты» публичного сценария AI Пиксель Тулс.
+    Одна задача для&nbsp;разработки по&nbsp;выбранному улучшению.
+    Прототип собран на&nbsp;токенах <a href="https://disk.yandex.ru/d/x5dlITdq4gUQMw" target="_blank" rel="noopener">UI Kit Пиксель Плюс</a>
+    и&nbsp;визуально опирается на&nbsp;экран «Подобранные промпты» публичного сценария AI Пиксель Тулс
   </p>
 
   <div class="tz">
     <p class="tz-title">Объяснить цепочку «промпты → автоконкуренты / аналитика» перед «Создать проект»</p>
 
-    <h3>Целевой пользователь и проблема</h3>
-    <p><strong>Пользователь:</strong> PM / маркетолог нишевого B2B-бренда (персона прохождения — PM BEANABOX).</p>
-    <p><strong>Проблема:</strong> на экране подобранных промптов перед Create не видно, что список запросов задаёт не только сбор ответов нейросетей, но и автоподбор конкурентов и основу аудита УТП. Пользователь правит или принимает промпты «на глаз» и получает первую пользу по чужому конкурентному полю.</p>
+    <h3>Для кого и&nbsp;в&nbsp;чём проблема</h3>
+    <p><strong>Кто:</strong> продакт или&nbsp;маркетолог нишевого бренда, который продаёт бизнесу (персона прохождения&nbsp;— продакт BEANABOX)</p>
+    <p><strong>Проблема:</strong> на&nbsp;экране подобранных промптов перед «Создать проект» не&nbsp;видно, что список запросов задаёт не&nbsp;только сбор ответов нейросетей, но&nbsp;и&nbsp;автоподбор конкурентов и&nbsp;основу разбора УТП. Человек правит или&nbsp;принимает промпты «на&nbsp;глаз» и&nbsp;получает первую пользу уже по&nbsp;чужому рынку конкурентов.</p>
 
-    <h3>Предлагаемое решение</h3>
-    <p><strong>Сейчас (as-is):</strong> как на экране создания проекта — info-блок «Отредактируйте и добавьте свои промпты, по которым будет собираться аналитика», заголовок «Подобранные промпты» с «?», <strong>текстовый список промптов с переносом строк</strong> (✎ / ✕, ресайз), CTA «Создать проект», виджет помощи. Последствия списка для автоконкурентов и УТП не показаны.</p>
-    <p><strong>После (to-be):</strong> тот же экран; список остаётся <strong>вертикальным (1 запрос = 1 строка)</strong> — так проще править и сверять; плюс пояснения до Create (см. ниже). В прототипе — переключатель as-is / to-be.</p>
+    <h3>Что предлагаем</h3>
+    <p><strong>Сейчас:</strong> как на&nbsp;экране создания проекта&nbsp;— синий блок «Отредактируйте и&nbsp;добавьте свои промпты, по&nbsp;которым будет собираться аналитика», заголовок «Подобранные промпты» с&nbsp;«?», <strong>текстовый список с&nbsp;переносом строк</strong> (✎ / ✕, высоту поля можно менять), кнопка «Создать проект», виджет помощи. Чем список грозит для&nbsp;автоконкурентов и&nbsp;УТП&nbsp;— не&nbsp;сказано.</p>
+    <p><strong>После:</strong> тот&nbsp;же экран; список остаётся <strong>вертикальным (1 запрос = 1 строка)</strong>&nbsp;— так проще править и&nbsp;сверять; плюс пояснения до&nbsp;создания проекта (см.&nbsp;ниже). В&nbsp;прототипе&nbsp;— переключатель «Сейчас / После».</p>
 
-    <h3>Что меняется в to-be</h3>
+    <h3>Что именно меняем</h3>
     <ul>
-      <li>Текст info-alert: не только «отредактируйте промпты», а явная цепочка последствий.</li>
-      <li>Визуальная цепочка из 4 шагов (компоненты карточек UI Kit).</li>
-      <li>Расширенная подсказка «?».</li>
-      <li>Предупреждение перед Create + уточняющая подпись у CTA.</li>
-      <li>Явный вертикальный список (1 запрос на строку) + счётчик загруженных запросов.</li>
-      <li>Состояния пустого списка / длинного списка / ошибки загрузки (см. ниже).</li>
+      <li>Текст в&nbsp;синем блоке: не&nbsp;только «отредактируйте промпты», а&nbsp;явная цепочка последствий</li>
+      <li>Визуальная цепочка из&nbsp;4 шагов (карточки из&nbsp;UI Kit)</li>
+      <li>Более подробная подсказка «?»</li>
+      <li>Предупреждение перед «Создать проект» и&nbsp;уточняющая подпись у&nbsp;кнопки</li>
+      <li>Явный вертикальный список (1 запрос на&nbsp;строку) и&nbsp;счётчик загруженных запросов</li>
+      <li>Состояния: пустой список / длинный список / ошибка загрузки (см.&nbsp;ниже)</li>
     </ul>
 
-    <h3>Логика (действия, переходы, бизнес-правила)</h3>
+    <h3>Как должно работать</h3>
     <ul>
-      <li>Экран показывается после подбора промптов и до создания проекта (как сейчас).</li>
-      <li>Редактирование / очистка / добавление промптов — список строк; пустые строки при Create игнорируются.</li>
-      <li>«Создать проект» активен только при ≥1 непустом промпте (см. состояния экрана).</li>
-      <li>Тексты цепочки — продуктный копирайт, не зависят от конкретного бренда; подставляются статично на этом шаге.</li>
-      <li>Подсказка «?» открывается по клику, закрывается по клику вне / повторному клику.</li>
-      <li>Схема из 4 шагов — информационная; при длинном списке может сворачиваться (см. состояния).</li>
-      <li>После Create — существующий auth / сохранение проекта; ТЗ не меняет post-Create flow.</li>
+      <li>Экран показывается после подбора промптов и&nbsp;до&nbsp;создания проекта (как сейчас)</li>
+      <li>Редактирование, очистка и&nbsp;добавление промптов&nbsp;— список строк; пустые строки при&nbsp;создании проекта игнорируются</li>
+      <li>«Создать проект» активна только если есть хотя&nbsp;бы один непустой промпт (см.&nbsp;состояния экрана)</li>
+      <li>Тексты цепочки&nbsp;— общие продуктовые формулировки, не&nbsp;зависят от&nbsp;конкретного бренда; на&nbsp;этом шаге подставляются как есть</li>
+      <li>Подсказка «?» открывается по&nbsp;клику, закрывается кликом снаружи или&nbsp;повторным кликом</li>
+      <li>Схема из&nbsp;4 шагов&nbsp;— только пояснение; при&nbsp;длинном списке её можно свернуть (см.&nbsp;состояния)</li>
+      <li>После «Создать проект»&nbsp;— привычный вход и&nbsp;сохранение проекта; это ТЗ не&nbsp;меняет сценарий после создания</li>
     </ul>
 
     <h3>Состояния экрана</h3>
     <ul>
-      <li><strong>Пустой список промптов:</strong> кнопка Create неактивна; показан текст «Добавьте хотя бы один промпт».</li>
-      <li><strong>Список с 1–5 промптами:</strong> цепочка отображается компактно; подсказка «?» доступна; Create активен.</li>
-      <li><strong>Список с 50+ промптами:</strong> появляется скролл в поле списка, счётчик загруженных запросов; цепочку можно свернуть в одну строку, чтобы не вытеснять список.</li>
-      <li><strong>Ошибка загрузки</strong> (если позже включат импорт файла): сообщение «Не удалось загрузить промпты» с кнопкой «Повторить»; список на экране не затирается.</li>
+      <li><strong>Пустой список промптов:</strong> кнопка «Создать проект» неактивна; текст «Добавьте хотя бы&nbsp;один промпт»</li>
+      <li><strong>Список с&nbsp;1–5 промптами:</strong> цепочка показывается компактно; подсказка «?» доступна; кнопка активна</li>
+      <li><strong>Список с&nbsp;50+ промптами:</strong> в&nbsp;поле списка появляется прокрутка и&nbsp;счётчик загруженных запросов; цепочку можно свернуть в&nbsp;одну строку, чтобы не&nbsp;выталкивать список</li>
+      <li><strong>Ошибка загрузки</strong> (если позже включат импорт файла): сообщение «Не&nbsp;удалось загрузить промпты» с&nbsp;кнопкой «Повторить»; уже показанный список не&nbsp;стираем</li>
     </ul>
 
-    <h3>Границы v1</h3>
-    <p><strong>Входит (полный объём):</strong> пункты из «Что меняется в to-be»; состояния экрана выше; адаптив в рамках текущей вёрстки шага. Effort ≈ 2.</p>
-    <p><strong>План Б (ультра-MVP, Effort ≈ 0.5):</strong> если визуальная цепочка и новые стейты не влезают в спринт — только новый текст info-alert + предупреждение перед «Создать проект». Схему из 4 шагов, счётчик и состояния длинного списка переносим на следующую итерацию.</p>
-    <p><strong>Вне скоупа v1:</strong> пресеты под видимость/репутацию/УТП; ручные конкуренты на этом экране; AI-перегенерация списка; экран подтверждения конкурентов до Create; изменение алгоритма автоподбора; правки paywall / waiting / лимитов; импорт файла и интеграции с SEO/Ads.</p>
-    <p><span class="tag-hyp">Гипотеза на следующий discovery (не в это ТЗ):</span> единый контур запросов с SEO/рекламой — импорт файла и синхронизация семантики, чтобы стратегия продвижения в ИИ не расходилась с другими каналами. Проверять отдельно после v1.</p>
+    <h3>Границы первой версии</h3>
+    <p><strong>Входит (полный объём):</strong> всё из&nbsp;блока «Что именно меняем»; состояния экрана выше; адаптив в&nbsp;рамках текущей вёрстки шага. Effort ≈ 2 person-weeks.</p>
+    <p><strong>План Б (минимум, Effort ≈ 0.5):</strong> если визуальная цепочка и&nbsp;новые состояния не&nbsp;влезают в&nbsp;спринт&nbsp;— только новый текст в&nbsp;синем блоке и&nbsp;предупреждение перед «Создать проект». Схему из&nbsp;4 шагов, счётчик и&nbsp;состояния длинного списка переносим на&nbsp;следующий заход.</p>
+    <p><strong>Не&nbsp;делаем в&nbsp;первой версии:</strong> готовые наборы промптов под&nbsp;видимость / репутацию / УТП; ручной ввод конкурентов на&nbsp;этом экране; пересборку списка нейросетью; отдельный экран подтверждения конкурентов до&nbsp;создания проекта; смену алгоритма автоподбора; правки экрана оплаты, ожидания отчёта и&nbsp;лимитов; импорт файла и&nbsp;связку с&nbsp;поиском и&nbsp;рекламой.</p>
+    <p><span class="tag-hyp">Идея на&nbsp;следующее исследование (не&nbsp;в&nbsp;это ТЗ):</span> один общий контур запросов с&nbsp;поиском и&nbsp;рекламой&nbsp;— импорт файла и&nbsp;выравнивание семантики, чтобы продвижение в&nbsp;ИИ не&nbsp;расходилось с&nbsp;другими каналами. Проверять отдельно после первой версии.</p>
 
-    <h3>Проверка результата</h3>
-    <p><strong>Качество (обязательный smoke):</strong> пользователь до Create видит и может пересказать связь «промпты → конкуренты/аналитика» (коридорный тест 5–7 человек сегмента нишевого B2B).</p>
-    <p><strong>Бизнес-метрики (направление, без выдуманных baseline):</strong></p>
+    <h3>Как поймём, что сработало</h3>
+    <p><strong>Качество (обязательная проверка):</strong> до&nbsp;«Создать проект» человек видит и&nbsp;может своими словами объяснить связь «промпты → конкуренты и&nbsp;аналитика» (короткий разговор с&nbsp;5–7 людьми из&nbsp;сегмента нишевых брендов для&nbsp;бизнеса)</p>
+    <p><strong>Метрики для&nbsp;бизнеса (направление, без&nbsp;выдуманных цифр «до»):</strong></p>
     <ul>
-      <li><strong>Activation Rate</strong> — конверсия из регистрации / Create в успешное создание проекта и просмотр релевантного аудита (или раздела конкурентов без отказа «не про нас»). Ожидаем статистически значимый рост после релиза относительно периода «до» — цифры «до» берём из продукта, здесь не придумываем.</li>
-      <li><strong>Отток / дроп на Paywall и Trial</strong> — снижение доли уходов на этом шаге, если ценность отчёта станет ближе к задаче клиента (релевантные конкуренты и УТП). Снимать сам Paywall до починки Core Value не предлагаем: это расширит воронку на «кривой» first value.</li>
-      <li><strong>Прокси-события:</strong> доля сессий с редактированием промптов до Create; обращения в поддержку / чат с формулировкой «не те конкуренты».</li>
+      <li><strong>Доля дошедших до&nbsp;пользы</strong>&nbsp;— из&nbsp;тех, кто зарегистрировался и&nbsp;создал проект, больше людей смотрят осмысленный аудит или&nbsp;раздел конкурентов без&nbsp;отказа «не&nbsp;про&nbsp;нас». Ждём рост после релиза относительно периода «до»&nbsp;— сами цифры «до» берём из&nbsp;продукта, здесь не&nbsp;придумываем.</li>
+      <li><strong>Уходы на&nbsp;экране оплаты и&nbsp;пробного платежа</strong>&nbsp;— доля уходов падает, если отчёт ближе к&nbsp;задаче клиента (свои конкуренты и&nbsp;УТП). Сам экран оплаты до&nbsp;починки первой пользы не&nbsp;снимаем: иначе расширим доступ к&nbsp;«кривому» отчёту.</li>
+      <li><strong>Косвенные сигналы:</strong> чаще правят промпты до&nbsp;создания проекта; в&nbsp;поддержку и&nbsp;чат реже пишут «не&nbsp;те конкуренты»</li>
     </ul>
 
     <h3>Открытые вопросы</h3>
     <ul>
-      <li>У команды: автоконкуренты всегда строятся только из промптов или ещё из описания бренда/деятельности? Текст цепочки должен это отражать точно.</li>
-      <li>У команды: можно ли безопасно обещать «аудит УТП» на этом шаге всем тарифам / trial?</li>
-      <li>У пользователей сегмента: достаточно ли схемы + текста, или нужен один пример «плохой vs хороший» промпт в том же alert?</li>
-      <li>Юридический/тон: формулировка «иначе аналитика будет не про вас» — ок для продукта или смягчить?</li>
+      <li>У&nbsp;команды: автоконкуренты всегда строятся только из&nbsp;промптов или&nbsp;ещё из&nbsp;описания бренда и&nbsp;деятельности? Текст цепочки должен это отражать точно</li>
+      <li>У&nbsp;команды: можно&nbsp;ли на&nbsp;этом шаге обещать «разбор УТП» всем тарифам и&nbsp;пробному доступу?</li>
+      <li>У&nbsp;людей из&nbsp;сегмента: хватает&nbsp;ли схемы и&nbsp;текста, или&nbsp;нужен один пример «плохой / хороший» промпт в&nbsp;том&nbsp;же блоке?</li>
+      <li>Тон и&nbsp;юридический угол: формулировка «иначе аналитика будет не&nbsp;про&nbsp;вас»&nbsp;— нормальна для&nbsp;продукта или&nbsp;лучше смягчить?</li>
     </ul>
 
     <div class="tz-proto">
       <p style="margin:0 0 6px"><strong>Прототип:</strong>
         <a href="03_prototype_prompts_chain.html" target="_blank" rel="noopener">03_prototype_prompts_chain.html</a>
-        — переключатель «Сейчас / После», кликабельная «?», CTA с демо-тостом.
+&nbsp;— переключатель «Сейчас / После», кликабельная «?», CTA с&nbsp;демо-тостом
       </p>
       <p style="margin:0;color:var(--muted);font-size:.9rem">UI Kit: цвета <code>--primary-btn #3d8b1a</code>, alert info, логотип из комплекта. Откройте файл локально рядом с папкой <code>_uikit</code>.</p>
       <iframe class="tz-iframe" title="Прототип экрана промптов" src="03_prototype_prompts_chain.html" loading="lazy"></iframe>
@@ -1679,11 +1701,11 @@
   <h2 id="ai-tools">6. Как собирала решение (AI-инструменты)</h2>
   <div class="ai-tools">
     <p>
-      Основной инструмент компиляции CJM, бэклога, ТЗ и кликабельного прототипа — <strong>Cursor</strong> (агент в IDE):
-      разбор экранов прохождения, сборка HTML-отчёта и прототипа на токенах UI Kit Пиксель Плюс.
-      Для сверки формулировок, шкалы RICE и полноты ответа на бриф дополнительно смотрела выводы <strong>DeepSeek</strong> и <strong>Gemini</strong>.
-      На погружение в продукт (прохождение сценария в текущих продуктах) и сборку артефактов ушло около <strong>4,5 часов</strong>.
-      На текущем варианте остановилась осознанно: лимит времени на тестовое исчерпан; дальше логичны CustDev по гипотезе цепочки и уточнение открытых вопросов с командой продукта.
+      Основной инструмент компиляции CJM, бэклога, ТЗ и&nbsp;кликабельного прототипа&nbsp;— <strong>Cursor</strong> (агент в&nbsp;IDE):
+      разбор экранов прохождения, сборка HTML-отчёта и&nbsp;прототипа на&nbsp;токенах UI Kit Пиксель Плюс.
+      Для&nbsp;сверки формулировок, шкалы RICE и&nbsp;полноты ответа на&nbsp;бриф дополнительно смотрела выводы <strong>DeepSeek</strong> и <strong>Gemini</strong>.
+      На&nbsp;погружение в&nbsp;продукт (прохождение сценария в&nbsp;текущих продуктах) и&nbsp;сборку артефактов ушло около <strong>4,5&nbsp;часов</strong>.
+      На&nbsp;текущем варианте остановилась осознанно: лимит времени на&nbsp;тестовое исчерпан; дальше логичны CustDev по&nbsp;гипотезе цепочки и&nbsp;уточнение открытых вопросов с&nbsp;командой продукта.
     </p>
   </div>
 
@@ -1722,9 +1744,9 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>Лидия Мялкина · Product Manager · <a href="https://lidee4ka.github.io/" target="_blank" rel="noopener">cv-PMAI</a></span>
+    <span class="foot-left">Лидия Мялкина · Product Manager · <a href="https://lidee4ka.github.io/" target="_blank" rel="noopener">cv-PMAI</a></span>
     <p class="slogan">«ЛУНА&nbsp;— ТВЁРДАЯ» <cite>©&nbsp;С.&nbsp;Королёв</cite></p>
-    <span>Ярославль · 2026</span>
+    <span class="foot-right">Ярославль · 2026</span>
   </div>
 </footer>
 
