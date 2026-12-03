@@ -1,4 +1,8 @@
-User-agent: *
-Allow: /
+﻿User-agent: *
+Disallow: /
 
-Sitemap: https://lidee4ka.github.io/cv-PMAI/sitemap.xml
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Yandex
+Disallow: /
