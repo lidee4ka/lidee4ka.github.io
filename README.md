@@ -2,7 +2,7 @@
 
 Готовая статика для GitHub Pages. Это не исходники Vite: заливайте **содержимое этой папки** в репозиторий.
 
-Адрес после публикации: **https://lidee4ka.github.io/cv-PMAI/**
+Адрес после публикации: **https://lidee4ka.github.io/**
 
 Имя репозитория — `cv-PMAI`. Короткое `cv` и живой `cv-reu` не трогаем: https://lidee4ka.github.io/cv-reu/ — дизайнерское резюме.
 
@@ -41,9 +41,9 @@
 3. Branch: **main**, folder: **/ (root)**
 4. Save
 
-Через одну-две минуты: **https://lidee4ka.github.io/cv-PMAI/**
+Через одну-две минуты: **https://lidee4ka.github.io/**
 
-Язык: русский — https://lidee4ka.github.io/cv-PMAI/ , английский — https://lidee4ka.github.io/cv-PMAI/en/ . В шапке переключатель **RU | EN**. Кнопки печати нет.
+Язык: русский — https://lidee4ka.github.io/ , английский — https://lidee4ka.github.io/en/ . В шапке переключатель **RU | EN**. Кнопки печати нет.
 
 Главная — продуктовое CV. Дизайнерская страница рядом: `/cv-PMAI/designer.html` (основной дизайнерский адрес по-прежнему `/cv-reu/`).
 

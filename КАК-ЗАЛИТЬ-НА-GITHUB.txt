@@ -6,7 +6,7 @@ Zip рядом:
 
   C:\Users\Лидия\Yandex.Disk\Резюме\cv-PMAI-github-pages.zip
 
-Сайт должен открыться здесь: https://lidee4ka.github.io/cv-PMAI/
+Сайт должен открыться здесь: https://lidee4ka.github.io/
 
 1. https://github.com/new
    Имя репозитория: cv-PMAI
