@@ -1,0 +1,11 @@
+---
+description: Новые страницы GitHub Pages — сразу noindex
+alwaysApply: true
+---
+
+# Pages · noindex by default
+
+Каждая новая HTML-страница в этом репозитории (`lidee4ka.github.io`) выходит с запретом индексации:
+
+- meta `robots` / `googlebot` / `yandex`: `noindex, nofollow, noarchive…`
+- не расширять `Allow` в `robots.txt` без явной просьбы (сейчас `Disallow: /`, кроме верификации Яндекса и `/cv-PMAI/`)
