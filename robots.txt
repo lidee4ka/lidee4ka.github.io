@@ -1,14 +1,23 @@
 User-agent: *
 Allow: /yandex_5538fcf1c5eadd89.html
 Allow: /cv-PMAI/
+Allow: /ai-pixeltools-cjm/
+Allow: /beanabox-catalog-redesign/
+Allow: /beanabox-lot-v-puti/
 Disallow: /
 
 User-agent: Googlebot
 Allow: /yandex_5538fcf1c5eadd89.html
 Allow: /cv-PMAI/
+Allow: /ai-pixeltools-cjm/
+Allow: /beanabox-catalog-redesign/
+Allow: /beanabox-lot-v-puti/
 Disallow: /
 
 User-agent: Yandex
 Allow: /yandex_5538fcf1c5eadd89.html
 Allow: /cv-PMAI/
+Allow: /ai-pixeltools-cjm/
+Allow: /beanabox-catalog-redesign/
+Allow: /beanabox-lot-v-puti/
 Disallow: /

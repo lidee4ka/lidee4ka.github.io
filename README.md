@@ -1,53 +1,29 @@
-# Лидия Мялкина — CV Product Manager · UX/UI · AI
+# Лидия Мялкина — CV + кейсы (GitHub Pages)
 
-Готовая статика для GitHub Pages. Это не исходники Vite: заливайте **содержимое этой папки** в репозиторий.
+User-site: **https://lidee4ka.github.io/**
 
-Адрес после публикации: **https://lidee4ka.github.io/**
+Репозиторий: `lidee4ka.github.io` (раньше `cv-PMAI`).
 
-Имя репозитория — `cv-PMAI`. Короткое `cv` и живой `cv-reu` не трогаем: https://lidee4ka.github.io/cv-reu/ — дизайнерское резюме.
+## Структура
 
-## Что вписать на https://github.com/new
-
-Аккаунт **lidee4ka**:
-
-| Поле | Что поставить |
+| Путь | Что |
 | --- | --- |
-| **Owner** | `lidee4ka` |
-| **Repository name** | `cv-PMAI` |
-| **Description** | `CV Лидии Мялкиной — Product Manager · UX/UI · AI` |
-| **Visibility** | **Public** |
-| **Add README** | Off |
-| **Add .gitignore** | No .gitignore |
-| **Add license** | No license |
+| `/` | Продуктовое резюме (RU), `noindex` |
+| `/en/` | Резюме EN |
+| `/cv-PMAI/` | Редирект со старого адреса |
+| `/ai-pixeltools-cjm/` | Кейс · тестовое Пиксель Плюс |
+| `/beanabox-catalog-redesign/` | Прототип редизайна каталога BEANABOX |
+| `/beanabox-lot-v-puti/` | Прототип «Лот в пути» |
 
-Кнопка **Create repository**. README не включайте — иначе GitHub создаст лишний файл поверх сайта.
+Отчёты BEANABOX позже кладём сюда же отдельными слешами (например `/beanabox-report-2026-11/`).
 
-## Как залить файлы
+Дизайнерское резюме по-прежнему: https://lidee4ka.github.io/cv-reu/
 
-Проще всего — **GitHub Desktop** (https://desktop.github.com):
+## Pages
 
-1. File → Add local repository → эта папка (`cv-PMAI-для-github`).
-2. Publish repository: owner `lidee4ka`, name `cv-PMAI`, Public.
-3. Если репозиторий уже создан на github.com/new — отметьте, что публикуете в существующий.
+Settings → Pages → Deploy from branch → `main` / root. В корне есть `.nojekyll`.
 
-В браузере GitHub папки (`assets/`, `sites/`, `cases/`) часто не принимаются drag-and-drop. Не заливайте zip целиком: распакуйте и отправьте **файлы внутри**.
-
-Если установлен GitHub CLI, в этой папке можно запустить `опубликовать.ps1` (Windows) или `опубликовать.sh` (Mac/Linux).
-
-## Включить Pages
-
-1. Репозиторий **Settings → Pages**
-2. **Build and deployment → Source:** Deploy from a branch
-3. Branch: **main**, folder: **/ (root)**
-4. Save
-
-Через одну-две минуты: **https://lidee4ka.github.io/**
-
-Язык: русский — https://lidee4ka.github.io/ , английский — https://lidee4ka.github.io/en/ . В шапке переключатель **RU | EN**. Кнопки печати нет.
-
-Главная — продуктовое CV. Дизайнерская страница рядом: `/cv-PMAI/designer.html` (основной дизайнерский адрес по-прежнему `/cv-reu/`).
-
-Не выбирайте GitHub Actions и не включайте Jekyll. В папке есть пустой файл `.nojekyll`.
+После переноса кейсов в этот репозиторий у старых project-репо лучше **выключить Pages**, чтобы не было конфликта путей.
 
 ## Контакты
 

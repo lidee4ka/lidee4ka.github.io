@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#5b9fd0"/>
+<meta name="color-scheme" content="light"/>
+<title>Тестовое Пиксель Плюс: CJM и ТЗ AI Пиксель Тулс — Лидия Мялкина</title>
+<meta name="description" content="Тестовое на вакансию Product Manager Пиксель Плюс: CJM, блокеры RICE, обоснование и ТЗ с прототипом цепочки промптов. Исполнитель — Лидия Мялкина."/>
+<meta name="author" content="Лидия Мялкина"/>
+<meta name="robots" content="noindex, nofollow"/>
+<meta name="googlebot" content="noindex, nofollow"/>
+<link rel="canonical" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+<link rel="alternate" hreflang="ru-RU" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+<link rel="alternate" hreflang="x-default" href="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+
+<meta property="og:type" content="article"/>
+<meta property="og:locale" content="ru_RU"/>
+<meta property="og:site_name" content="Лидия Мялкина · Product Manager"/>
+<meta property="og:title" content="Тестовое Пиксель Плюс: CJM и ТЗ AI Пиксель Тулс — Лидия Мялкина"/>
+<meta property="og:description" content="CJM, приоритет блокеров RICE и ТЗ с прототипом улучшения экрана промптов для AI Пиксель Тулс. Вакансия Product Manager в B2B SaaS."/>
+<meta property="og:url" content="https://lidee4ka.github.io/ai-pixeltools-cjm/"/>
+<meta property="og:image" content="https://lidee4ka.github.io/og-cover-ru.jpg?v=6"/>
+<meta property="og:image:alt" content="Лидия Мялкина — продакт-менеджер, тестовое задание Пиксель Плюс"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Тестовое Пиксель Плюс: CJM и ТЗ — Лидия Мялкина"/>
+<meta name="twitter:description" content="CJM, RICE и ТЗ с прототипом для AI Пиксель Тулс. Product Manager, B2B SaaS."/>
+<meta name="twitter:image" content="https://lidee4ka.github.io/og-cover-ru.jpg?v=6"/>
+<meta name="twitter:image:alt" content="Лидия Мялкина — тестовое задание Пиксель Плюс"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "inLanguage": "ru-RU",
+  "headline": "Тестовое задание Пиксель Плюс: CJM, блокеры RICE и ТЗ с прототипом",
+  "description": "Разбор AI Пиксель Тулс глазами нового пользователя: CJM, приоритезация блокеров и ТЗ улучшения экрана промптов.",
+  "datePublished": "2026-09-28",
+  "dateModified": "2026-09-29",
+  "author": {
+    "@type": "Person",
+    "name": "Лидия Мялкина",
+    "url": "https://lidee4ka.github.io/ai-pixeltools-cjm/",
+    "email": "lv@mialkina.ru"
+  },
+  "about": {
+    "@type": "JobPosting",
+    "title": "Продуктовый менеджер / Product Manager в B2B SaaS — Discovery и AI-прототипирование",
+    "url": "https://hh.ru/vacancy/136839649",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Пиксель Плюс"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Резюме Лидии Мялкиной",
+    "url": "https://lidee4ka.github.io/"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+  @font-face {
+    font-family: "Gilroy";
+    src: url("fonts/Gilroy-Light.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Gilroy";
+    src: url("fonts/Gilroy-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Gilroy";
+    src: url("fonts/Gilroy-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Gilroy";
+    src: url("fonts/Gilroy-Semibold.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Gilroy";
+    src: url("fonts/Gilroy-ExtraBold.woff") format("woff");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* Live theme from https://lidee4ka.github.io/ */
+  :root {
+    --navy: #5b9fd0;
+    --navy-ink: #3f86b8;
+    --burgundy: #6b7280;
+    --gold: #DDFD2C;
+    --gold-soft: #e8ff7a;
+    --paper: #f9f9f9;
+    --paper-2: #f3f7e8;
+    --white: #fff;
+    --ink: #1a1c1f;
+    --muted: #6b7280;
+    --line: #e8eef2;
+    --blue: #5b9fd0;
+    --peach: #bad8f3;
+    --lime: #DDFD2C;
+    --violet: #5b9fd0;
+    --shadow: 0 12px 32px #1a1c1f10;
+    --radius: 10px;
+    --link: #5b9fd0;
+    --cta: #DDFD2C;
+    --sans: "Gilroy", "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+    --max: 1400px;
+    --th: #f3f7e8;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font: 500 17px/1.62 var(--sans);
+    letter-spacing: 0;
+    text-rendering: optimizeLegibility;
+    background-color: #f9f9f9;
+    background-image:
+      radial-gradient(900px 520px at 12% 8%, #dfe9f2cc 0%, transparent 58%),
+      radial-gradient(820px 480px at 88% 18%, #eff2e1cc 0%, transparent 55%),
+      radial-gradient(760px 520px at 20% 42%, #ebf2d3c2 0%, transparent 58%),
+      radial-gradient(700px 460px at 82% 58%, #bad8f399 0%, transparent 55%),
+      radial-gradient(780px 500px at 30% 78%, #f6faedb8 0%, transparent 58%),
+      radial-gradient(720px 440px at 75% 92%, #e1eaf3b0 0%, transparent 55%),
+      linear-gradient(180deg, #f7f8fa 0%, #eef3f8 14%, #f3f7e8 28%, #f9f9f9 42%, #eef2e4 56%, #e8f0f6 70%, #f5f8ef 84%, #f7f8fa 100%);
+  }
+
+  .doc-header {
+    background: transparent;
+    border-radius: 0;
+    padding: 0;
+    margin-bottom: 20px;
+    box-shadow: none;
+  }
+  .doc-header .kicker { margin-bottom: 10px; }
+  .doc-header h1 { margin-bottom: 8px; }
+  .doc-lead {
+    color: var(--ink);
+    font-size: 1.05rem;
+    max-width: 48rem;
+    margin: 0 0 20px;
+  }
+  .doc-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px 24px;
+    margin: 0;
+    padding: 18px 0 0;
+    border-top: 1px solid var(--line);
+  }
+  .doc-facts dt {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 500;
+  }
+  .doc-facts dd {
+    margin: 4px 0 0;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .doc-facts a { font-weight: 500; }
+
+  .note {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    font-size: 0.98rem;
+    margin: 0 0 28px;
+    box-shadow: none;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .note strong {
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .wrap {
+    width: min(var(--max), calc(100% - 40px));
+    margin-inline: auto;
+    padding: 40px 0 72px;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--sans);
+    color: #1a1c1f;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    margin: 0;
+  }
+  h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.08;
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.15;
+    margin: 40px 0 14px;
+  }
+
+  .kicker {
+    color: #6b7280;
+    letter-spacing: 0.02em;
+    margin: 0 0 14px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+
+  .meta {
+    color: var(--muted);
+    font-size: 0.98rem;
+    margin: 0 0 22px;
+    font-weight: 400;
+  }
+
+  .card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 18px;
+    border: 0;
+    box-shadow: 0 10px 28px #1a1c1f0c;
+  }
+
+  .cjm-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    border: 0;
+    border-radius: 15px;
+    background: var(--white);
+    box-shadow: 0 10px 28px #1a1c1f0c;
+  }
+  .cjm-scroll::-webkit-scrollbar { height: 10px; }
+  .cjm-scroll::-webkit-scrollbar-thumb {
+    background: #5b9fd0;
+    border-radius: 8px;
+  }
+  .cjm-scroll::-webkit-scrollbar-track {
+    background: #e8eef2;
+    border-radius: 8px;
+  }
+
+  table.cjm {
+    border-collapse: separate;
+    border-spacing: 0;
+    min-width: max-content;
+    font-size: 0.875rem;
+  }
+  table.cjm th, table.cjm td {
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 14px;
+    vertical-align: top;
+    min-width: 220px;
+    max-width: 260px;
+  }
+  table.cjm th.row-label, table.cjm td.row-label {
+    position: sticky;
+    left: 0;
+    z-index: 3;
+    background: #f3f7e8;
+    min-width: 140px;
+    max-width: 160px;
+    font-weight: 600;
+    color: #1a1c1f;
+    border-right: 2px solid #dde5c8;
+  }
+  table.cjm thead th {
+    background: #f3f7e8;
+    color: #1a1c1f;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  table.cjm thead th.row-label {
+    z-index: 4;
+    background: #f3f7e8;
+    color: #1a1c1f;
+  }
+  table.cjm tbody tr:nth-child(even) td:not(.row-label) { background: #fafbfc; }
+  table.cjm tbody tr:nth-child(odd) td:not(.row-label) { background: var(--white); }
+
+  .stage-num {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+
+  .thumb {
+    display: block;
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+    border: 0;
+    cursor: zoom-in;
+    background: #e8eef2;
+    box-shadow: 0 4px 14px #1a1c1f0a;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .thumb:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px #1a1c1f14;
+  }
+  .thumb-hint { color: var(--muted); font-size: 0.72rem; margin-top: 6px; }
+
+  .blockers-wrap {
+    overflow-x: auto;
+    border-radius: 15px;
+    border: 0;
+    background: var(--white);
+    box-shadow: 0 10px 28px #1a1c1f0c;
+  }
+  table.blockers {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    background: var(--white);
+  }
+  table.blockers th, table.blockers td {
+    border: 1px solid var(--line);
+    padding: 12px 14px;
+    vertical-align: top;
+    text-align: left;
+  }
+  table.blockers thead th {
+    background: #f3f7e8;
+    color: #1a1c1f;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  table.blockers thead th span { color: var(--muted) !important; font-weight: 500; }
+  table.blockers tbody tr:nth-child(even) td { background: #fafbfc; }
+  table.blockers tbody tr.is-pick td {
+    background: #f6ffd6;
+  }
+  table.blockers tbody tr.is-pick td.name {
+    font-weight: 600;
+  }
+  table.blockers .num {
+    width: 48px;
+    text-align: center;
+    font-weight: 600;
+    color: #1a1c1f;
+  }
+  table.blockers .rice {
+    font-weight: 600;
+    color: #3f86b8;
+    white-space: nowrap;
+  }
+  table.blockers .metric { text-align: center; white-space: nowrap; }
+  table.blockers .name { min-width: 260px; font-weight: 500; }
+  table.blockers .jtbd { min-width: 280px; color: var(--ink); }
+
+  .type-tag {
+    display: inline;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--ink);
+    border: 0;
+    font-size: inherit;
+    font-weight: 500;
+    box-shadow: none;
+  }
+
+  .scales {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 8px 0 16px;
+  }
+  .scales strong { color: var(--ink); font-weight: 600; }
+
+  code {
+    font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+    font-size: 0.88em;
+    background: #e8eef2;
+    border: 0;
+    border-radius: 8px;
+    padding: 2px 8px;
+    color: #1a1c1f;
+  }
+
+  a { color: var(--link); }
+  a:hover { color: var(--navy-ink); }
+
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 28, 31, 0.88);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img {
+    max-width: min(96vw, 1400px);
+    max-height: 92vh;
+    border-radius: 15px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+
+
+  /* Funnel map */
+  .funnel {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 10px 28px #1a1c1f0c;
+    padding: 22px 22px 18px;
+    margin: 0 0 8px;
+  }
+  .funnel-track {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 8px;
+    align-items: stretch;
+    margin-bottom: 18px;
+  }
+  .funnel-stage {
+    background: #f3f7e8;
+    border-radius: 10px;
+    padding: 10px 10px 12px;
+    min-height: 72px;
+    position: relative;
+  }
+  .funnel-stage::after {
+    content: "→";
+    position: absolute;
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #bad8f3;
+    font-weight: 600;
+    z-index: 1;
+  }
+  .funnel-stage:last-child::after { content: none; }
+  .funnel-stage .fs-num {
+    display: block;
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  .funnel-stage .fs-title {
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+  .funnel-stage.is-aha {
+    background: #5b9fd0;
+  }
+  .funnel-stage.is-aha .fs-num { color: #e8ff7a; }
+  .funnel-stage.is-aha .fs-title { color: #fff; }
+
+  .funnel-blockers {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .fb-col {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-height: 1px;
+  }
+  .fb {
+    border-radius: 10px;
+    padding: 8px 9px;
+    font-size: 0.72rem;
+    line-height: 1.3;
+    font-weight: 500;
+    background: #e8eef2;
+    color: var(--ink);
+  }
+  .fb .fb-rice {
+    display: block;
+    color: var(--muted);
+    font-size: 0.68rem;
+    margin-top: 3px;
+  }
+  .fb.is-pick {
+    background: #DDFD2C;
+    color: #1a1c1f;
+    box-shadow: 0 4px 14px #DDFD2C66;
+  }
+  .fb.is-pick .fb-rice { color: #3f86b8; font-weight: 600; }
+  .fb.is-low {
+    background: #fafbfc;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+  }
+  .funnel-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 22px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  .funnel-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .funnel-legend i {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    display: inline-block;
+  }
+  .lg-pick { background: #DDFD2C; }
+  .lg-mid { background: #e8eef2; }
+  .lg-low { background: #fafbfc; border: 1px dashed #cfd8e0; }
+  .lg-aha { background: #5b9fd0; }
+
+  @media (max-width: 1100px) {
+    .funnel-track, .funnel-blockers {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .funnel-stage:nth-child(4)::after { content: none; }
+  }
+  @media (max-width: 720px) {
+    .funnel-track, .funnel-blockers {
+      grid-template-columns: 1fr 1fr;
+    }
+    .funnel-stage:nth-child(even)::after { content: none; }
+  }
+
+  /* Choice / rationale */
+  .choice {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 10px 28px #1a1c1f0c;
+    padding: 26px 28px;
+    margin: 8px 0 28px;
+  }
+  .choice-pick {
+    margin: 0 0 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .choice-pick .label {
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 500;
+    margin: 0 0 6px;
+  }
+  .choice-pick h3 {
+    font-size: clamp(18px, 2.2vw, 22px);
+    font-weight: 500;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .choice-pick .rice-line {
+    color: #3f86b8;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .choice-grid {
+    display: grid;
+    gap: 18px;
+  }
+  .choice-item h4 {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .choice-item p, .choice-item li {
+    margin: 0;
+    color: var(--ink);
+    font-size: 0.98rem;
+  }
+  .choice-item ul {
+    margin: 6px 0 0;
+    padding-left: 1.15rem;
+  }
+  .choice-item li { margin: 4px 0; }
+  .tag-obs, .tag-hyp {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    border-radius: 999px;
+    padding: 2px 8px;
+    margin-right: 6px;
+    vertical-align: 1px;
+  }
+  .tag-obs { background: #dfe9f2; color: #3f86b8; }
+  .tag-hyp { background: #f3f7e8; color: #5a6b3a; }
+  .choice-shot {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  .choice-shot img {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+    cursor: zoom-in;
+    box-shadow: 0 4px 14px #1a1c1f0a;
+  }
+  .choice-shot .shot-cap {
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  @media (max-width: 720px) {
+    .choice { padding: 20px 18px; }
+    .choice-shot { grid-template-columns: 1fr; }
+  }
+
+
+  /* TZ block */
+  .tz {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 10px 28px #1a1c1f0c;
+    padding: 26px 28px;
+    margin: 8px 0 28px;
+  }
+  .tz h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 22px 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .tz h3:first-child { margin-top: 0; }
+  .tz p, .tz li { margin: 0 0 8px; font-size: 0.98rem; }
+  .tz ul { margin: 6px 0 10px; padding-left: 1.15rem; }
+  .tz .tz-title {
+    font-size: clamp(18px, 2.2vw, 22px);
+    font-weight: 500;
+    margin: 0 0 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .tz-proto {
+    margin-top: 18px;
+    padding: 16px;
+    background: #f3f7e8;
+    border-radius: 10px;
+  }
+  .tz-proto a {
+    color: #3f86b8;
+    font-weight: 600;
+  }
+  .tz-iframe {
+    width: 100%;
+    height: 720px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-top: 12px;
+    background: #fff;
+  }
+  .rice-box {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 12px 0 0;
+    margin: 8px 0 28px;
+    font-size: 0.95rem;
+  }
+  .ai-tools {
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 10px 28px #1a1c1f0c;
+    padding: 18px 20px;
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+  }
+  .rice-box p, .ai-tools p { margin: 0 0 10px; }
+  .rice-box p:last-child, .ai-tools p:last-child { margin-bottom: 0; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: #5b9fd0;
+    color: #fff;
+    box-shadow: 0 6px 18px #5b9fd044;
+  }
+  .btn-primary:hover, .btn-primary:focus-visible { background: #3f86b8; color: #fff; }
+  .btn-ghost {
+    background: var(--white);
+    color: #1a1c1f;
+    box-shadow: 0 4px 14px #1a1c1f12;
+  }
+  .btn-ghost:hover, .btn-ghost:focus-visible { background: #f3f7e8; color: #1a1c1f; }
+
+  .contacts {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 28px 40px;
+    background: #5b9fd0;
+    color: #fff;
+    border-radius: 15px;
+    padding: 36px;
+    box-shadow: 0 16px 40px #5b9fd044;
+    margin: 8px 0 0;
+  }
+  .contacts h2 {
+    color: #fff;
+    font-size: clamp(22px, 3vw, 28px);
+    margin: 0 0 12px;
+  }
+  .contacts p, .contacts b { color: #fff; margin: 0 0 12px; }
+  .contacts p:last-child { margin-bottom: 0; }
+  .contacts a { color: #DDFD2C; text-decoration: none; }
+  .contacts a:hover { color: #e8ff7a; }
+  .contacts .btn-primary,
+  .contacts .btn-primary:hover {
+    background: #DDFD2C;
+    color: #1a1c1f;
+    box-shadow: none;
+  }
+  .contacts .btn-ghost,
+  .contacts .btn-ghost:hover,
+  .contacts .btn-ghost:focus-visible {
+    background: #fff;
+    color: #1a1c1f;
+    box-shadow: 0 4px 14px #1a1c1f14;
+  }
+  .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 0;
+  }
+  .contact-actions .btn { margin: 0; }
+
+  .site-footer {
+    margin-top: 8px;
+    padding: 28px 0 40px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .site-footer .wrap {
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+  .site-footer a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .site-footer a:hover { color: var(--navy-ink); }
+  .site-footer .slogan {
+    margin: 0;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .site-footer .slogan cite {
+    font-style: normal;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  @media (max-width: 720px) {
+    .contacts {
+      grid-template-columns: 1fr;
+      padding: 20px 16px;
+      border-radius: 12px;
+      gap: 20px;
+    }
+    .contact-actions { gap: 8px; }
+    .contact-actions .btn {
+      min-height: 42px;
+      padding: 0 14px;
+      font-size: 13px;
+      width: 100%;
+    }
+    .site-footer { padding: 20px 0 36px; font-size: 12px; }
+  }
+
+  @media (max-width: 720px) {
+    .tz { padding: 20px 18px; }
+    .tz-iframe { height: 640px; }
+  }
+
+
+  .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #fffffff5;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 8px 24px #1a1c1f0a;
+    transform: translateY(-110%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+  .site-nav.is-visible {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .site-nav-inner {
+    width: min(var(--max), calc(100% - 40px));
+    margin-inline: auto;
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .site-nav-brand {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--ink);
+    flex-shrink: 0;
+  }
+  .site-nav-brand b { font-size: 15px; font-weight: 600; line-height: 1.2; }
+  .site-nav-brand span { font-size: 12px; color: var(--muted); font-weight: 500; }
+  .site-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 2px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .site-nav-links a {
+    color: var(--ink);
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+  .site-nav-links a:hover,
+  .site-nav-links a:focus-visible,
+  .site-nav-links a.is-active {
+    background: var(--white);
+    box-shadow: 0 4px 14px #1a1c1f12;
+    color: #1a1c1f;
+  }
+  .nav-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--white);
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    padding: 0;
+  }
+  .nav-toggle span {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    height: 2px;
+    background: var(--ink);
+    border-radius: 1px;
+    transition: transform .2s, opacity .2s, top .2s;
+  }
+  .nav-toggle span:nth-child(1) { top: 15px; }
+  .nav-toggle span:nth-child(2) { top: 21px; }
+  .nav-toggle span:nth-child(3) { top: 27px; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) {
+    top: 21px;
+    transform: rotate(45deg);
+  }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) {
+    top: 21px;
+    transform: rotate(-45deg);
+  }
+  @media (max-width: 900px) {
+    .nav-toggle { display: block; }
+    .site-nav-inner { position: relative; }
+    .site-nav-links {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      gap: 4px;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: 0 12px 32px #1a1c1f14;
+    }
+    .site-nav.is-open .site-nav-links { display: flex; }
+    .site-nav-links a {
+      padding: 12px 14px;
+      border-radius: 10px;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .wrap { width: calc(100% - 24px); padding-top: 28px; }
+    h1 { font-size: 28px; }
+    .site-nav-inner { width: calc(100% - 24px); }
+  }
+</style>
+</head>
+<body id="top">
+
+<nav class="site-nav" id="site-nav" aria-label="Разделы отчёта">
+  <div class="site-nav-inner">
+    <a class="site-nav-brand" href="#top">
+      <b>Лидия Мялкина</b>
+      <span>Тестовое · Пиксель Плюс</span>
+    </a>
+    <div class="site-nav-links" id="site-nav-links">
+      <a href="#cjm">CJM</a>
+      <a href="#funnel">Воронка</a>
+      <a href="#blockers">Блокеры</a>
+      <a href="#choice">Выбор</a>
+      <a href="#tz">ТЗ</a>
+      <a href="#ai-tools">AI</a>
+      <a href="#kontakty">Связаться</a>
+    </div>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav-links" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="doc-header">
+    <p class="kicker">Тестовое задание · Пиксель Плюс</p>
+    <h1>AI Пиксель Тулс: путь нового пользователя, блокеры и приоритеты</h1>
+    <p class="doc-lead">
+      Разбор сервиса <a href="https://ai.pixeltools.ru/" target="_blank" rel="noopener">ai.pixeltools.ru</a>
+      глазами нового пользователя: от регистрации до первых результатов.
+      Цель — понять задачу пользователя, зафиксировать препятствия, расставить приоритеты
+      и выбрать одно наиболее важное улучшение.
+    </p>
+    <dl class="doc-facts">
+      <div>
+        <dt>Исполнитель</dt>
+        <dd>Лидия Мялкина · <a href="https://lidee4ka.github.io/" target="_blank" rel="noopener">резюме</a></dd>
+      </div>
+      <div>
+        <dt>Вакансия</dt>
+        <dd><a href="https://hh.ru/vacancy/136839649" target="_blank" rel="noopener">Product Manager · Пиксель Плюс</a></dd>
+      </div>
+      <div>
+        <dt>Дата</dt>
+        <dd>28–29 сентября 2026</dd>
+      </div>
+      <div>
+        <dt>Роль в сценарии</dt>
+        <dd>PM стартапа BEANABOX</dd>
+      </div>
+      <div>
+        <dt>Метод</dt>
+        <dd>CJM + Jobs-to-be-Done · RICE</dd>
+      </div>
+    </dl>
+  </header>
+
+  <div class="note">
+    <strong>Первая польза для персонажа:</strong> за один сеанс увидеть видимость бренда в ответах ИИ,
+    тональность (репутация), конкурентное окружение и зацепки для усиления УТП.
+    Фокус разбора — путь <strong>создание проекта → первая польза</strong>, а не тестирование оплаты.
+    <br/><br/>
+    Для PM BEANABOX первая польза — это не просто увидеть цифры, а понять, упоминается ли бренд в ответах нейросетей
+    на запросы его целевой аудитории (обжарщики, владельцы кафе, закупщики в фудтехе) и какие конкуренты при этом всплывают.
+    Если система подбирает конкурентов из другой ниши (например, маркетплейсы), ценность отчёта обнуляется:
+    нельзя ни отстроиться, ни усилить УТП на чужом конкурентном поле.
+  </div>
+
+  <h2 id="cjm">1. Customer Journey Map</h2>
+  <p class="meta">
+    Карта фиксирует полный путь от входа до первой пользы и показывает,
+    на каком этапе срывается задача пользователя. По ней собраны блокеры ниже.
+    Таблицу можно прокрутить вправо; клик по превью внизу увеличивает скрин.
+  </p>
+
+  <div class="cjm-scroll card" style="padding:0">
+    <table class="cjm">
+      <thead>
+        <tr>
+          <th class="row-label">Слой</th>
+          <th><span class="stage-num">Этап 0</span>Awareness / вход</th>
+          <th><span class="stage-num">Этап 1</span>Setup — промпты</th>
+          <th><span class="stage-num">Этап 2</span>Registration / Auth</th>
+          <th><span class="stage-num">Этап 3</span>First entry</th>
+          <th><span class="stage-num">Этап 4</span>Paywall / сводка</th>
+          <th><span class="stage-num">Этап 5</span>Payment 99 ₽</th>
+          <th><span class="stage-num">Этап 6</span>First run / лимиты</th>
+          <th><span class="stage-num">Этап 7</span>Waiting</th>
+          <th><span class="stage-num">Этап 8</span>First insight</th>
+          <th><span class="stage-num">Этап 9</span>Competitors</th>
+          <th><span class="stage-num">Этап 10</span>ИИ-помощник</th>
+          <th><span class="stage-num">Этап 11</span>Audit / УТП</th>
+          <th><span class="stage-num">Этап 12</span>Next / access</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="row-label">Stage</td>
+          <td>Awareness → Intent</td>
+          <td>Onboarding / Configuration</td>
+          <td>Account creation</td>
+          <td>First login / Orientation</td>
+          <td>Activation / Paywall</td>
+          <td>Conversion / Payment</td>
+          <td>First value attempt</td>
+          <td>Processing / Waiting</td>
+          <td>Aha / First insight</td>
+          <td>Analysis / Competitive framing</td>
+          <td>Guided interpretation</td>
+          <td>Synthesis / Audit</td>
+          <td>Retention / Collaboration</td>
+        </tr>
+        <tr>
+          <td class="row-label">Job этапа</td>
+          <td>Понять, решает ли сервис задачу видимости бренда в ИИ, и запустить анализ для BEANABOX</td>
+          <td>Задать запросы, по которым потом смотреть видимость и репутацию</td>
+          <td>Сохранить проект и продолжить без потери данных</td>
+          <td>Вернуться к своему проекту и первой видимости бренда</td>
+          <td>Увидеть видимость, тональность и конкурентное окружение</td>
+          <td>Разблокировать данные и перейти к видимости бренда</td>
+          <td>Запустить сбор ответов нейросетей по своим промптам</td>
+          <td>Понять, когда можно действовать и можно ли уйти со страницы</td>
+          <td>Понять, видят ли нас ИИ и как говорят о бренде</td>
+          <td>Понять, с кем нас сравнивают нейросети, и отстроиться</td>
+          <td>Уточнить описание бренда/УТП и спросить про видимость</td>
+          <td>Сравнить бренд с правильными конкурентами по продуктам, ЦА, ценам, УТП</td>
+          <td>Понять «что дальше» и при необходимости отдать доступ коллеге</td>
+        </tr>
+        <tr>
+          <td class="row-label">Actions</td>
+          <td>Открывает ai.pixeltools.ru; заполняет бренд и деятельность; выбирает нейросети; запускает анализ</td>
+          <td>Редактирует промпты; создаёт проект</td>
+          <td>OAuth Яндекс ID через Google; ожидание редиректа</td>
+          <td>Параллельно GEO-факторы, сводка, смежные вкладки</td>
+          <td>Открывает сводку; пытается работать с фильтрами</td>
+          <td>Уходит на tools.pixelplus.ru; пробует ЮMoney; оплачивает картой 99 ₽</td>
+          <td>Нажимает «Обновить весь проект»</td>
+          <td>Смотрит прогресс ~48–51%, шапку отчёта, план шагов</td>
+          <td>Смотрит позиции/упоминания; читает тональность и ответы</td>
+          <td>Смотрит график; сверяет «конкурентов»; пытается сменить набор</td>
+          <td>Пишет вопрос про описание бренда; пытается пользоваться чатом</td>
+          <td>Выбирает конкурентов; генерирует аудит; пробует автогенерацию</td>
+          <td>Рекомендации; гостевые ссылки; добавление доступа; события</td>
+        </tr>
+        <tr>
+          <td class="row-label">Touchpoints</td>
+          <td>Лендинг модуля; форма; CTA</td>
+          <td>Экран подобранных промптов; «Создать проект»</td>
+          <td>Passport Яндекса; Google account chooser</td>
+          <td>/geo-factors; навигация; сводка</td>
+          <td>Сводка; баннер демо; модалка 99 ₽</td>
+          <td>card/bind; ЮMoney/ЮKassa; форма карты</td>
+          <td>Модалка лимитов (~34k)</td>
+          <td>Прогресс-бар; онбординг-план</td>
+          <td>Таблица позиций и упоминаний</td>
+          <td>Раздел конкурентов; барчарт</td>
+          <td>/assistant; footer</td>
+          <td>/audit; SWOT; степпер</td>
+          <td>Настройки доступа; события</td>
+        </tr>
+        <tr>
+          <td class="row-label">Emotions</td>
+          <td>Интерес, готовность пробовать</td>
+          <td>Недооценивает вес шага («просто ключи»)</td>
+          <td>Раздражение от длинной цепочки входа</td>
+          <td>Легко отвлекается от «моих результатов»</td>
+          <td>Ожидал инсайт — видит размытые данные</td>
+          <td>Готов платить; бесит нестабильный UI кошелька</td>
+          <td>Sticker shock по лимитам</td>
+          <td>Неопределённость, тревога закрыть вкладку</td>
+          <td>Интерес; нули без пояснения сбивают</td>
+          <td>Потеря доверия к нерелевантному набору</td>
+          <td>Ожидал переводчика данных — баг UI</td>
+          <td>Текст местами полезен, входной набор подрывает доверие</td>
+          <td>Collaboration неочевидна</td>
+        </tr>
+        <tr>
+          <td class="row-label">Friction</td>
+          <td>Не очевидна важность описания бренда/деятельности как фундамента всех настроек проекта</td>
+          <td>Не объяснено, что промпты = база автоподбора конкурентов и всей аналитики → первая польза может быть «не про задачу»</td>
+          <td>Продукт → Яндекс → Google → обратно</td>
+          <td>«Энциклопедия GEO» вместо линии бренда в ИИ</td>
+          <td>Первая польза не выдана; шаг 1 плана = оплата</td>
+          <td>Кнопка ЮMoney пропала (частный случай); оплата картой; автосписания</td>
+          <td>Неясна цена первого ответа на Job</td>
+          <td>Нет ETA; нет «можно закрыть»; CTA опережает данные</td>
+          <td>«Что значит 0%?»; нет моста к действию</td>
+          <td>Не те конкуренты; нельзя задать своих</td>
+          <td>Footer поверх чата (возможен локальный баг; не first value)</td>
+          <td>Неясно «Оцените…»; автогенерация непрозрачна</td>
+          <td>«Пользователь не найден» без правила про регистрацию</td>
+        </tr>
+        <tr>
+          <td class="row-label">Opportunity</td>
+          <td>Держать value prop в терминах бренда/репутации/УТП</td>
+          <td>Пресеты под видимость/репутацию/УТП; предупреждение перед create</td>
+          <td>Упростить вход; прогресс «сохраняем проект»</td>
+          <td>Deep-link в созданный проект после логина</td>
+          <td>First Look / preview до полного trial</td>
+          <td>Оплата — вне фокуса тестового; note в бэклоге</td>
+          <td>Safe defaults первого прогона</td>
+          <td>ETA, «можно закрыть», уведомления</td>
+          <td>Insight-слой + 1–2 CTA</td>
+          <td>Ручной/подтверждённый список конкурентов</td>
+          <td>Низкий приоритет; проверить на других браузерах</td>
+          <td>Аудит только по подтверждённым конкурентам</td>
+          <td>Invite-flow с копирайтом; явный next step</td>
+        </tr>
+        <tr>
+          <td class="row-label">Скрин</td>
+          <td><img class="thumb" src="cjm_screens/00_landing_form.jpg" alt="Этап 0" data-full="cjm_screens/00_landing_form.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/01_prompts_create.jpg" alt="Этап 1" data-full="cjm_screens/01_prompts_create.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/02_auth_yandex_google.jpg" alt="Этап 2" data-full="cjm_screens/02_auth_yandex_google.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/03_geo_after_login.jpg" alt="Этап 3" data-full="cjm_screens/03_geo_after_login.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/04_summary_paywall.jpg" alt="Этап 4" data-full="cjm_screens/04_summary_paywall.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/05_payment_card_bind.jpg" alt="Этап 5" data-full="cjm_screens/05_payment_card_bind.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/06_limits_update_modal.jpg" alt="Этап 6" data-full="cjm_screens/06_limits_update_modal.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/07_waiting_progress.jpg" alt="Этап 7" data-full="cjm_screens/07_waiting_progress.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/08_positions_mentions.jpg" alt="Этап 8" data-full="cjm_screens/08_positions_mentions.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/09_competitors.jpg" alt="Этап 9" data-full="cjm_screens/09_competitors.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/10_assistant_footer.jpg" alt="Этап 10" data-full="cjm_screens/10_assistant_footer.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/11_audit_swot.jpg" alt="Этап 11" data-full="cjm_screens/11_audit_swot.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+          <td><img class="thumb" src="cjm_screens/12_access_settings.jpg" alt="Этап 12" data-full="cjm_screens/12_access_settings.jpg"/><div class="thumb-hint">клик — увеличить</div></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+
+  <h2 id="funnel">2. Карта блокеров на воронке до первой пользы</h2>
+  <p class="meta">
+    Воронка сжата до пути <strong>вход → создание проекта → первая польза</strong>
+    (видимость / репутация / отстройка). Лаймом выделен выбранный фокус улучшения.
+  </p>
+
+  <div class="funnel" aria-label="Карта блокеров на воронке">
+    <div class="funnel-track">
+      <div class="funnel-stage"><span class="fs-num">Этап 0</span><span class="fs-title">Описание бренда</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этап 1</span><span class="fs-title">Промпты → Create</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этапы 2–3</span><span class="fs-title">Auth / вход</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этапы 4–5</span><span class="fs-title">Paywall / оплата</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этап 6</span><span class="fs-title">Лимиты запуска</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этап 7</span><span class="fs-title">Ожидание</span></div>
+      <div class="funnel-stage is-aha"><span class="fs-num">Этап 8</span><span class="fs-title">Первая польза</span></div>
+      <div class="funnel-stage"><span class="fs-num">Этапы 9–11</span><span class="fs-title">Конкуренты / УТП</span></div>
+    </div>
+    <div class="funnel-blockers">
+      <div class="fb-col">
+        <div class="fb">Роль описания неочевидна<span class="fb-rice">RICE 9.6 · №4</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb is-pick">Не объяснена цепочка «промпты → автоконкуренты / аналитика»<span class="fb-rice">RICE 12.2 · №1 · выбор</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb is-low">Длинная цепочка входа<span class="fb-rice">вне топа RICE</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb">Paywall до инсайта<span class="fb-rice">RICE 8.0 · №6</span></div>
+        <div class="fb is-low">ЮMoney пропала<span class="fb-rice">RICE 2.5 · №12</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb">Шок лимитов ~34k<span class="fb-rice">RICE 9.0 · №5</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb">Нет ETA / «можно закрыть»<span class="fb-rice">RICE 10.8 · №2</span></div>
+        <div class="fb">Шум онбординг-плана<span class="fb-rice">RICE 6.4 · №7</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb">0% без интерпретации<span class="fb-rice">RICE 5.6 · №8</span></div>
+      </div>
+      <div class="fb-col">
+        <div class="fb">Не те конкуренты<span class="fb-rice">RICE 10.2 · №3 · следствие №1</span></div>
+      </div>
+    </div>
+    <div class="funnel-legend">
+      <span><i class="lg-pick"></i>Выбранное улучшение</span>
+      <span><i class="lg-mid"></i>Сильный блокер на пути</span>
+      <span><i class="lg-low"></i>Низкий приоритет / частный кейс</span>
+      <span><i class="lg-aha"></i>Момент первой пользы</span>
+    </div>
+  </div>
+
+  <h2 id="blockers">3. Блокеры и приоритеты (RICE)</h2>
+  <p class="meta">
+    Блокеры сформулированы как <strong>что / где / когда</strong> и отсортированы по RICE:
+    <strong>(Reach × Impact × Confidence) / Effort</strong>.
+    Чем выше балл — тем раньше стоит чинить на пути к первой пользе.
+  </p>
+
+  <div class="blockers-wrap card" style="padding:0">
+    <table class="blockers" id="blockers">
+      <thead>
+        <tr>
+          <th class="num">№</th>
+          <th class="name">Название блокера<br/><span style="font-weight:500;font-size:.75rem">что / где / когда</span></th>
+          <th>Тип</th>
+          <th class="jtbd">Влияние на задачу пользователя<br/><span style="font-weight:500;font-size:.78rem">Job этапа и связь с целью сессии</span></th>
+          <th class="metric">R</th>
+          <th class="metric">I</th>
+          <th class="metric">C</th>
+          <th class="metric">E</th>
+          <th class="metric">RICE</th>
+        </tr>
+      </thead>
+                  <tbody>
+        <tr class="is-pick">
+          <td class="num">1</td>
+          <td class="name">Не объяснена цепочка «промпты → автоконкуренты/аналитика» на экране подобранных промптов перед «Создать проект»</td>
+          <td><span class="type-tag">Продукт · старт и качество данных</span></td>
+          <td class="jtbd"><strong>Этап 1 Job:</strong> задать запросы для видимости и репутации. <br/><em>Суть:</em> пользователь правит или принимает промпты «на глаз», не видя цепи промпты → ответы нейросетей → видимость/тональность → автоподбор конкурентов → аудит/УТП. Ошибка на старте системно портит первую пользу по сквозным Jobs «конкуренты» и «УТП»</td>
+          <td class="metric">9</td>
+          <td class="metric">3</td>
+          <td class="metric">0.90</td>
+          <td class="metric">2</td>
+          <td class="metric rice">12.2</td>
+        </tr>
+        <tr>
+          <td class="num">2</td>
+          <td class="name">Нет ETA и правила «можно закрыть вкладку» на сводке проекта во время первого анализа</td>
+          <td><span class="type-tag">Продукт · ожидание</span></td>
+          <td class="jtbd"><strong>Этап 7 Job:</strong> понять, когда можно действовать. Откладывает aha по сквозному Job «видимость»; риск ухода до первой пользы</td>
+          <td class="metric">9</td>
+          <td class="metric">2</td>
+          <td class="metric">0.90</td>
+          <td class="metric">1.5</td>
+          <td class="metric rice">10.8</td>
+        </tr>
+        <tr>
+          <td class="num">3</td>
+          <td class="name">Нерелевантные конкуренты и нельзя задать своих в разделах конкурентов/аудита после первых данных</td>
+          <td><span class="type-tag">Продукт · качество данных</span></td>
+          <td class="jtbd"><strong>Этапы 9–11 Job:</strong> отстроиться и усилить УТП. Прямо бьёт по сквозным Jobs «отстройка» и «УТП»; часто следствие неверных промптов/описания на старте</td>
+          <td class="metric">8</td>
+          <td class="metric">3</td>
+          <td class="metric">0.85</td>
+          <td class="metric">2</td>
+          <td class="metric rice">10.2</td>
+        </tr>
+        <tr>
+          <td class="num">4</td>
+          <td class="name">Не очевидна роль описания бренда и видов деятельности как фундамента настроек на форме до создания проекта</td>
+          <td><span class="type-tag">Продукт · онбординг</span></td>
+          <td class="jtbd"><strong>Этап 0–1 Job:</strong> корректно задать контекст проекта до создания. <br/><em>Суть:</em> поля выглядят как анкета, а не фундамент. От них зависят промпты, релевантность анализа и дальнейшие настройки. Неточное описание → первая польза по «видимости бренда» считается по неверной нише</td>
+          <td class="metric">9</td>
+          <td class="metric">2.5</td>
+          <td class="metric">0.85</td>
+          <td class="metric">2</td>
+          <td class="metric rice">9.6</td>
+        </tr>
+        <tr>
+          <td class="num">5</td>
+          <td class="name">Модалка «Обновить проект» предлагает до десятков тысяч лимитов в кабинете сразу после оплаты</td>
+          <td><span class="type-tag">Продукт · упаковка лимитов</span></td>
+          <td class="jtbd"><strong>Этап 6 Job:</strong> запустить сбор ответов. Пугает до первого замера видимости</td>
+          <td class="metric">9</td>
+          <td class="metric">2.5</td>
+          <td class="metric">0.80</td>
+          <td class="metric">2</td>
+          <td class="metric rice">9.0</td>
+        </tr>
+        <tr>
+          <td class="num">6</td>
+          <td class="name">Данные сводки закрыты модалкой paywall на /summary сразу после создания первого проекта</td>
+          <td><span class="type-tag">Продукт · монетизация</span></td>
+          <td class="jtbd"><strong>Этап 4 Job:</strong> увидеть видимость/тональность. Блокирует первую пользу до платежа. Для юрлиц paywall часто терпим, если уже видна ценность; здесь важен как препятствие на пути к результату, а не как тема оплаты сама по себе</td>
+          <td class="metric">10</td>
+          <td class="metric">3</td>
+          <td class="metric">0.80</td>
+          <td class="metric">3</td>
+          <td class="metric rice">8.0</td>
+        </tr>
+        <tr>
+          <td class="num">7</td>
+          <td class="name">План онбординга шумит текстом и опережает готовность данных на сводке во время ожидания/первых результатов</td>
+          <td><span class="type-tag">Продукт · онбординг</span></td>
+          <td class="jtbd"><strong>Этапы 6–8 Job:</strong> дождаться и прочитать видимость. Отвлекает от сквозного Job «видимость / репутация»</td>
+          <td class="metric">8</td>
+          <td class="metric">1.5</td>
+          <td class="metric">0.80</td>
+          <td class="metric">1.5</td>
+          <td class="metric rice">6.4</td>
+        </tr>
+        <tr>
+          <td class="num">8</td>
+          <td class="name">Метрики 0%/прочерки без интерпретации в «Позициях и упоминаниях» в момент первого aha</td>
+          <td><span class="type-tag">Продукт · слой инсайта</span></td>
+          <td class="jtbd"><strong>Этап 8 Job:</strong> понять, видят ли нас ИИ. Без интерпретации aha по «видимости» и «репутации» может не случиться</td>
+          <td class="metric">8</td>
+          <td class="metric">2.5</td>
+          <td class="metric">0.70</td>
+          <td class="metric">2.5</td>
+          <td class="metric rice">5.6</td>
+        </tr>
+        <tr>
+          <td class="num">9</td>
+          <td class="name">Непрозрачные «Оцените…», автогенерация и шаги плана на /audit после первых данных</td>
+          <td><span class="type-tag">Продукт · UX шагов</span></td>
+          <td class="jtbd"><strong>Этап 11 Job:</strong> сравнить бренд и усилить УТП. Затрудняет план по сквозному Job «УТП» после первой пользы</td>
+          <td class="metric">6</td>
+          <td class="metric">1</td>
+          <td class="metric">0.80</td>
+          <td class="metric">1</td>
+          <td class="metric rice">4.8</td>
+        </tr>
+        <tr>
+          <td class="num">10</td>
+          <td class="name">Ошибка «пользователь не найден» в настройках доступа проекта при попытке добавить коллегу</td>
+          <td><span class="type-tag">Продукт · совместный доступ</span></td>
+          <td class="jtbd"><strong>Этап 12 Job:</strong> отдать доступ коллеге. Вне пути первой пользы</td>
+          <td class="metric">4</td>
+          <td class="metric">1.5</td>
+          <td class="metric">0.90</td>
+          <td class="metric">1.5</td>
+          <td class="metric rice">3.6</td>
+        </tr>
+        <tr>
+          <td class="num">11</td>
+          <td class="name">Мелкий текст про автосписания и countdown на экране оплаты 99 ₽ (card/bind) в момент платежа</td>
+          <td><span class="type-tag">Продукт · тексты доверия</span></td>
+          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. Второстепенен относительно пути к первой пользе; влияет на доверие в момент оплаты</td>
+          <td class="metric">5</td>
+          <td class="metric">1</td>
+          <td class="metric">0.55</td>
+          <td class="metric">1</td>
+          <td class="metric rice">2.8</td>
+        </tr>
+        <tr>
+          <td class="num">12</td>
+          <td class="name">Кнопка списания ЮMoney пропала на tools.pixelplus.ru/card/bind в момент оплаты trial 99 ₽</td>
+          <td><span class="type-tag">Внешний сервис · платежи</span></td>
+          <td class="jtbd"><strong>Этап 5 Job:</strong> разблокировать данные. <br/><em>Суть:</em> в прохождении кнопка кошелька пропала; оплата затем прошла картой. Частный случай, низкий приоритет относительно пути к первой пользе</td>
+          <td class="metric">3</td>
+          <td class="metric">1.5</td>
+          <td class="metric">0.55</td>
+          <td class="metric">1</td>
+          <td class="metric rice">2.5</td>
+        </tr>
+        <tr>
+          <td class="num">13</td>
+          <td class="name">Чат ИИ-помощника перекрыт footer на /assistant при уточнении бренда/УТП</td>
+          <td><span class="type-tag">Баг UI · локальный кейс</span></td>
+          <td class="jtbd"><strong>Этап 10 Job:</strong> уточнить описание бренда/УТП. Не на критическом пути к первой пользе. Возможно, особенность конкретного браузера; низкий охват и уверенность</td>
+          <td class="metric">2</td>
+          <td class="metric">0.5</td>
+          <td class="metric">0.40</td>
+          <td class="metric">0.5</td>
+          <td class="metric rice">0.8</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="rice-box">
+    <p><strong>Шкалы:</strong>
+      Reach — 1–10 (10 = все новые пользователи);
+      Impact — 0.25–3 (3 = блокирует или системно искажает первую пользу);
+      Confidence — 0.5–1.0;
+      Effort — 0.5–5 (5 = максимальная сложность в person-weeks).
+    </p>
+    <p><strong>Пример расчёта блокера №1:</strong>
+      Reach 9 (почти все пользователи проходят экран промптов)
+      × Impact 3 (без понимания цепочки первая польза искажена)
+      × Confidence 0.9 (наблюдение с экрана в одном прохождении; требует валидации на сегменте)
+      / Effort 2 (полный to-be: цепочка, тексты, счётчик, состояния)
+      = <strong>12.2</strong>.
+    </p>
+    <p>
+      <strong>Effort и план Б:</strong> оценка 2 person-weeks — ориентир на полный объём to-be (4 шага, адаптив, новые стейты).
+      Разработка часто пессимизирует сроки. Если визуальная цепочка не влезает в 1 спринт —
+      <em>ультра-MVP (Effort ≈ 0.5):</em> только новый текст info-alert + предупреждение перед «Создать проект»
+      (без схемы из 4 шагов и без новых состояний длинного списка). RICE при E=0.5 ≈ 48.6 — приоритет ещё выше, объём меньше.
+    </p>
+  </div>
+
+
+  <h2 id="choice">4. Почему это одно улучшение</h2>
+  <p class="meta">
+    Согласованы шкалы и цифры RICE/ICE. Ниже — обоснование выбора №1 по структуре задания.
+    <span class="tag-obs">Наблюдение</span> — факт с экрана в одном прохождении.
+    <span class="tag-hyp">Гипотеза</span> — предположение о сегменте, требует проверки.
+  </p>
+
+  <div class="choice">
+    <div class="choice-pick">
+      <p class="label">Выбранное улучшение</p>
+      <h3>Объяснить цепочку «промпты → автоконкуренты / аналитика» на экране подобранных промптов перед «Создать проект»</h3>
+      <p class="rice-line">RICE 12.2 · Reach 9 · Impact 3 · Confidence 0.90 · Effort 2 (план Б: E≈0.5)</p>
+    </div>
+
+    <div class="choice-grid">
+      <div class="choice-item">
+        <h4>Проблема</h4>
+        <p>
+          На шаге <strong>Setup — промпты</strong> (этап 1) пользователь правит или принимает список запросов,
+          не понимая, что эти промпты задают не только «что измерить», но и основу автоподбора конкурентов
+          и всей последующей аналитики. Job этапа — задать запросы для видимости и репутации — формально выполняется,
+          но без связи с последствиями шага.
+        </p>
+      </div>
+
+      <div class="choice-item">
+        <h4>Основание</h4>
+        <p>
+          <span class="tag-obs">Наблюдение</span>
+          На экране подобранных промптов перед «Создать проект» нет явного объяснения цепочки
+          промпты → ответы нейросетей → видимость/тональность → автоконкуренты → аудит/УТП.
+          Позже, уже после оплаты и ожидания, в разделе конкурентов появились нерелевантные бренды
+          (маркетплейсы / не ниша BEANABOX), а задать своих конкурентов было нельзя.
+        </p>
+        <div class="choice-shot">
+          <img class="thumb" src="cjm_screens/01_prompts_create.jpg" alt="Экран подобранных промптов перед Создать проект" data-full="cjm_screens/01_prompts_create.jpg"/>
+          <img class="thumb" src="cjm_screens/09_competitors.jpg" alt="Нерелевантные конкуренты после первого прогона" data-full="cjm_screens/09_competitors.jpg"/>
+          <div class="shot-cap" style="grid-column:1/-1">
+            Слева — этап 1: промпты перед Create (где нет объяснения последствий).
+            Справа — этап 9: следствие — нерелевантные автоконкуренты. Клик увеличивает.
+          </div>
+        </div>
+      </div>
+
+      <div class="choice-item">
+        <h4>Последствие</h4>
+        <p>
+          <span class="tag-obs">Наблюдение</span>
+          Первая польза по отстройке и УТП приходит «кривой»: цифры и аудит считаются вокруг чужого конкурентного поля.
+          Доверие к отчёту падает именно в момент, когда сервис должен доказать ценность.
+        </p>
+        <p style="margin-top:8px">
+          <span class="tag-hyp">Гипотеза</span>
+          Часть пользователей сегмента B2B (как PM BEANABOX) уйдёт или не продлит trial, решив, что продукт
+          «не про их нишу», хотя корень — входные промпты, а не модель целиком.
+        </p>
+      </div>
+
+      <div class="choice-item">
+        <h4>Приоритет</h4>
+        <p>Начинаем с этого, а не с других сильных блокеров, потому что:</p>
+        <ul>
+          <li><strong>Максимальный RICE (12.2)</strong> при согласованных шкалах — выше ожидания (10.8) и «не тех конкурентов» (10.2).</li>
+          <li><strong>Корневая причина:</strong> блокер №3 (нерелевантные конкуренты) часто следствие ошибки на этапе 1; чинить только ручной список конкурентов — лечить симптом.</li>
+          <li><strong>Почему не Paywall первым (RICE 8.0), хотя он режет 100% бесплатных:</strong> снимать Paywall или давать Freemium до починки релевантности выдачи — значит сжигать трафик. Пользователь увидит бесплатный, но «кривой» отчёт по чужим конкурентам и уйдёт навсегда с выводом «продукт не про нас». Сначала чиним Core Value (рамка промптов → данные), потом расширяем воронку и монетизацию.</li>
+          <li><strong>Лимиты и ETA</strong> важны после Create, но не спасают, если входные данные задают чужой рынок.</li>
+          <li><strong>ЮMoney / footer</strong> — частный или локальный кейс, вне ставки на create → first value.</li>
+        </ul>
+      </div>
+
+      <div class="choice-item">
+        <h4>Ожидаемый эффект и проверка</h4>
+        <p>После улучшения пользователь на экране промптов понимает последствия списка запросов и может скорректировать их под видимость / репутацию / нишу до Create.</p>
+        <ul>
+          <li><strong>Бизнес-эффект (гипотеза, без выдуманных baseline):</strong> рост Activation Rate — конверсия из регистрации / Create в успешный просмотр релевантного аудита или раздела конкурентов; снижение оттока на Paywall / Trial, потому что ценность отчёта ближе к бизнес-задаче клиента. Цифры «до» не задаём — внутренних данных нет; направление метрик фиксируем заранее.</li>
+          <li><strong>Продуктовые сигналы:</strong> доля проектов с правкой промптов до Create; доля «своих» конкурентов в автоподборе; меньше отказов «не те конкуренты».</li>
+          <li><strong>Качество:</strong> коридорный тест 5–7 человек сегмента — пользователь может пересказать связь «промпты → конкуренты / аналитика» без подсказки.</li>
+        </ul>
+      </div>
+
+      <div class="choice-item">
+        <h4>Что проверить в CustDev (одно прохождение ≠ исследование)</h4>
+        <p>
+          <span class="tag-hyp">Гипотеза для интервью</span>
+          PM / маркетолог нишевого B2B (как BEANABOX) на старте воспринимает промпты как «ключи для отчёта»,
+          а не как рамку конкурентного поля — и поэтому не инвестирует время в правку до Create.
+        </p>
+        <p style="margin-top:8px">Спросить у представителя сегмента:</p>
+        <ul>
+          <li>«Когда вы задаёте запросы к нейросетям, что для вас важнее в первой сессии — видимость бренда, тональность или список конкурентов?»</li>
+          <li>«Если бы система сказала, что от этих промптов зависят автоконкуренты и УТП-аудит — что бы вы изменили в списке до создания проекта?»</li>
+          <li>«В каком случае вы готовы платить trial, а в каком решите, что сервис „не про вашу нишу“?»</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+  <h2 id="tz">5. ТЗ в backlog + прототип</h2>
+  <p class="meta">
+    Одна задача для разработки по выбранному улучшению.
+    Прототип собран на токенах <a href="https://disk.yandex.ru/d/x5dlITdq4gUQMw" target="_blank" rel="noopener">UI Kit Пиксель Плюс</a>
+    и визуально опирается на экран «Подобранные промпты» публичного сценария AI Пиксель Тулс.
+  </p>
+
+  <div class="tz">
+    <p class="tz-title">Объяснить цепочку «промпты → автоконкуренты / аналитика» перед «Создать проект»</p>
+
+    <h3>Целевой пользователь и проблема</h3>
+    <p><strong>Пользователь:</strong> PM / маркетолог нишевого B2B-бренда (персона прохождения — PM BEANABOX).</p>
+    <p><strong>Проблема:</strong> на экране подобранных промптов перед Create не видно, что список запросов задаёт не только сбор ответов нейросетей, но и автоподбор конкурентов и основу аудита УТП. Пользователь правит или принимает промпты «на глаз» и получает первую пользу по чужому конкурентному полю.</p>
+
+    <h3>Предлагаемое решение</h3>
+    <p><strong>Сейчас (as-is):</strong> как на экране создания проекта — info-блок «Отредактируйте и добавьте свои промпты, по которым будет собираться аналитика», заголовок «Подобранные промпты» с «?», <strong>текстовый список промптов с переносом строк</strong> (✎ / ✕, ресайз), CTA «Создать проект», виджет помощи. Последствия списка для автоконкурентов и УТП не показаны.</p>
+    <p><strong>После (to-be):</strong> тот же экран; список остаётся <strong>вертикальным (1 запрос = 1 строка)</strong> — так проще править и сверять; плюс пояснения до Create (см. ниже). В прототипе — переключатель as-is / to-be.</p>
+
+    <h3>Что меняется в to-be</h3>
+    <ul>
+      <li>Текст info-alert: не только «отредактируйте промпты», а явная цепочка последствий.</li>
+      <li>Визуальная цепочка из 4 шагов (компоненты карточек UI Kit).</li>
+      <li>Расширенная подсказка «?».</li>
+      <li>Предупреждение перед Create + уточняющая подпись у CTA.</li>
+      <li>Явный вертикальный список (1 запрос на строку) + счётчик загруженных запросов.</li>
+      <li>Состояния пустого списка / длинного списка / ошибки загрузки (см. ниже).</li>
+    </ul>
+
+    <h3>Логика (действия, переходы, бизнес-правила)</h3>
+    <ul>
+      <li>Экран показывается после подбора промптов и до создания проекта (как сейчас).</li>
+      <li>Редактирование / очистка / добавление промптов — список строк; пустые строки при Create игнорируются.</li>
+      <li>«Создать проект» активен только при ≥1 непустом промпте (см. состояния экрана).</li>
+      <li>Тексты цепочки — продуктный копирайт, не зависят от конкретного бренда; подставляются статично на этом шаге.</li>
+      <li>Подсказка «?» открывается по клику, закрывается по клику вне / повторному клику.</li>
+      <li>Схема из 4 шагов — информационная; при длинном списке может сворачиваться (см. состояния).</li>
+      <li>После Create — существующий auth / сохранение проекта; ТЗ не меняет post-Create flow.</li>
+    </ul>
+
+    <h3>Состояния экрана</h3>
+    <ul>
+      <li><strong>Пустой список промптов:</strong> кнопка Create неактивна; показан текст «Добавьте хотя бы один промпт».</li>
+      <li><strong>Список с 1–5 промптами:</strong> цепочка отображается компактно; подсказка «?» доступна; Create активен.</li>
+      <li><strong>Список с 50+ промптами:</strong> появляется скролл в поле списка, счётчик загруженных запросов; цепочку можно свернуть в одну строку, чтобы не вытеснять список.</li>
+      <li><strong>Ошибка загрузки</strong> (если позже включат импорт файла): сообщение «Не удалось загрузить промпты» с кнопкой «Повторить»; список на экране не затирается.</li>
+    </ul>
+
+    <h3>Границы v1</h3>
+    <p><strong>Входит (полный объём):</strong> пункты из «Что меняется в to-be»; состояния экрана выше; адаптив в рамках текущей вёрстки шага. Effort ≈ 2.</p>
+    <p><strong>План Б (ультра-MVP, Effort ≈ 0.5):</strong> если визуальная цепочка и новые стейты не влезают в спринт — только новый текст info-alert + предупреждение перед «Создать проект». Схему из 4 шагов, счётчик и состояния длинного списка переносим на следующую итерацию.</p>
+    <p><strong>Вне скоупа v1:</strong> пресеты под видимость/репутацию/УТП; ручные конкуренты на этом экране; AI-перегенерация списка; экран подтверждения конкурентов до Create; изменение алгоритма автоподбора; правки paywall / waiting / лимитов; импорт файла и интеграции с SEO/Ads.</p>
+    <p><span class="tag-hyp">Гипотеза на следующий discovery (не в это ТЗ):</span> единый контур запросов с SEO/рекламой — импорт файла и синхронизация семантики, чтобы стратегия продвижения в ИИ не расходилась с другими каналами. Проверять отдельно после v1.</p>
+
+    <h3>Проверка результата</h3>
+    <p><strong>Качество (обязательный smoke):</strong> пользователь до Create видит и может пересказать связь «промпты → конкуренты/аналитика» (коридорный тест 5–7 человек сегмента нишевого B2B).</p>
+    <p><strong>Бизнес-метрики (направление, без выдуманных baseline):</strong></p>
+    <ul>
+      <li><strong>Activation Rate</strong> — конверсия из регистрации / Create в успешное создание проекта и просмотр релевантного аудита (или раздела конкурентов без отказа «не про нас»). Ожидаем статистически значимый рост после релиза относительно периода «до» — цифры «до» берём из продукта, здесь не придумываем.</li>
+      <li><strong>Отток / дроп на Paywall и Trial</strong> — снижение доли уходов на этом шаге, если ценность отчёта станет ближе к задаче клиента (релевантные конкуренты и УТП). Снимать сам Paywall до починки Core Value не предлагаем: это расширит воронку на «кривой» first value.</li>
+      <li><strong>Прокси-события:</strong> доля сессий с редактированием промптов до Create; обращения в поддержку / чат с формулировкой «не те конкуренты».</li>
+    </ul>
+
+    <h3>Открытые вопросы</h3>
+    <ul>
+      <li>У команды: автоконкуренты всегда строятся только из промптов или ещё из описания бренда/деятельности? Текст цепочки должен это отражать точно.</li>
+      <li>У команды: можно ли безопасно обещать «аудит УТП» на этом шаге всем тарифам / trial?</li>
+      <li>У пользователей сегмента: достаточно ли схемы + текста, или нужен один пример «плохой vs хороший» промпт в том же alert?</li>
+      <li>Юридический/тон: формулировка «иначе аналитика будет не про вас» — ок для продукта или смягчить?</li>
+    </ul>
+
+    <div class="tz-proto">
+      <p style="margin:0 0 6px"><strong>Прототип:</strong>
+        <a href="03_prototype_prompts_chain.html" target="_blank" rel="noopener">03_prototype_prompts_chain.html</a>
+        — переключатель «Сейчас / После», кликабельная «?», CTA с демо-тостом.
+      </p>
+      <p style="margin:0;color:var(--muted);font-size:.9rem">UI Kit: цвета <code>--primary-btn #3d8b1a</code>, alert info, логотип из комплекта. Откройте файл локально рядом с папкой <code>_uikit</code>.</p>
+      <iframe class="tz-iframe" title="Прототип экрана промптов" src="03_prototype_prompts_chain.html" loading="lazy"></iframe>
+    </div>
+  </div>
+
+
+  <h2 id="ai-tools">6. Как собирала решение (AI-инструменты)</h2>
+  <div class="ai-tools">
+    <p>
+      Основной инструмент компиляции CJM, бэклога, ТЗ и кликабельного прототипа — <strong>Cursor</strong> (агент в IDE):
+      разбор экранов прохождения, сборка HTML-отчёта и прототипа на токенах UI Kit Пиксель Плюс.
+      Для сверки формулировок, шкалы RICE и полноты ответа на бриф дополнительно смотрела выводы <strong>DeepSeek</strong> и <strong>Gemini</strong>.
+      На погружение в продукт (прохождение сценария в текущих продуктах) и сборку артефактов ушло около <strong>4,5 часов</strong>.
+      На текущем варианте остановилась осознанно: лимит времени на тестовое исчерпан; дальше логичны CustDev по гипотезе цепочки и уточнение открытых вопросов с командой продукта.
+    </p>
+  </div>
+
+  <section id="kontakty" style="margin-top:36px">
+    <div class="contacts">
+      <div>
+        <h2>Связаться</h2>
+        <p>
+          Ищу full-time вовлечение в&nbsp;один продукт. Удалённо (MSK&nbsp;/ JST). Юридически комфортен формат
+          НПД (самозанятость) на&nbsp;старте с&nbsp;перспективой перехода в&nbsp;штат. Нужен продакт, который
+          сам соберёт кликабельный прототип до&nbsp;разработки? Напишите&nbsp;— покажу на&nbsp;вашей задаче.
+          Готова к&nbsp;короткому тестовому
+        </p>
+        <p class="contact-actions">
+          <a class="btn btn-primary" href="https://t.me/LidaMialkina" target="_blank" rel="noreferrer">Telegram</a>
+          <a class="btn btn-ghost" href="mailto:lv@mialkina.ru">Почта</a>
+        </p>
+      </div>
+      <div>
+        <p><b>Почта</b><br /><a href="mailto:lv@mialkina.ru">lv@mialkina.ru</a></p>
+        <p>
+          <b>Telegram</b><br />
+          <a href="https://t.me/LidaMialkina">@LidaMialkina</a>
+        </p>
+        <p>
+          <b>Профили</b><br />
+          <a href="https://www.linkedin.com/in/lidiia-mialkina/" target="_blank" rel="noreferrer">LinkedIn</a><br />
+          <a href="https://www.behance.net/lidee4ka" target="_blank" rel="noreferrer">Behance</a><br />
+          <a href="https://lidee4ka.github.io/" target="_blank" rel="noreferrer">Резюме / CV</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Лидия Мялкина · Product Manager · <a href="https://lidee4ka.github.io/" target="_blank" rel="noopener">cv-PMAI</a></span>
+    <p class="slogan">«ЛУНА&nbsp;— ТВЁРДАЯ» <cite>©&nbsp;С.&nbsp;Королёв</cite></p>
+    <span>Ярославль · 2026</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <img id="lightbox-img" alt="Увеличенный скрин этапа"/>
+</div>
+
+<script>
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.querySelectorAll('img.thumb').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.dataset.full || img.src;
+      lbImg.alt = img.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') lb.classList.remove('open');
+  });
+</script>
+
+<script>
+  (function () {
+    const nav = document.getElementById('site-nav');
+    const toggle = document.getElementById('nav-toggle');
+    const links = [...document.querySelectorAll('.site-nav-links a')];
+    const sections = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+    const closeMenu = () => {
+      if (!nav || !toggle) return;
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Открыть меню');
+    };
+
+    const onScroll = () => {
+      if (nav) nav.classList.toggle('is-visible', window.scrollY > 500);
+      if (window.scrollY <= 500) closeMenu();
+      let current = sections[0];
+      for (const s of sections) {
+        if (s.getBoundingClientRect().top <= 96) current = s;
+      }
+      links.forEach(a => a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id));
+    };
+
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+      });
+    }
+    links.forEach(a => a.addEventListener('click', closeMenu));
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+
+</body>
+</html>
