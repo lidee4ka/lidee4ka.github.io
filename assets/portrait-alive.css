@@ -1,0 +1,83 @@
+/* Living portrait: subtle breathe / tilt / rare blink on the site avatar */
+.portrait-alive{
+  position:relative;
+  display:inline-flex;
+  flex-shrink:0;
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  overflow:hidden;
+  line-height:0;
+  vertical-align:middle;
+  isolation:isolate;
+}
+.portrait-alive > .brand-mark{
+  width:100%;
+  height:100%;
+  transform-origin:50% 58%;
+  will-change:transform;
+  backface-visibility:hidden;
+}
+.portrait-alive.is-alive > .brand-mark{
+  animation:portrait-breathe 6.4s ease-in-out infinite;
+}
+/* Soft lid pass — reads as a blink only at avatar scale, not a meme eyelid */
+.portrait-alive::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  z-index:1;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(48, 36, 28, 0.22) 0%,
+      rgba(48, 36, 28, 0.1) 38%,
+      transparent 58%
+    );
+  opacity:0;
+  transform:translate3d(0, -55%, 0);
+}
+.portrait-alive.is-blinking::after{
+  animation:portrait-blink 170ms ease-in-out;
+}
+@keyframes portrait-breathe{
+  0%, 100%{
+    transform:translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+  28%{
+    transform:translate3d(0, -0.7px, 0) scale(1.028) rotate(0.45deg);
+  }
+  58%{
+    transform:translate3d(0, 0.35px, 0) scale(1.012) rotate(-0.35deg);
+  }
+  82%{
+    transform:translate3d(0, -0.25px, 0) scale(1.02) rotate(0.2deg);
+  }
+}
+@keyframes portrait-blink{
+  0%, 100%{
+    opacity:0;
+    transform:translate3d(0, -55%, 0);
+  }
+  40%, 55%{
+    opacity:1;
+    transform:translate3d(0, 8%, 0);
+  }
+}
+@media (max-width:960px){
+  .portrait-alive{
+    width:36px;
+    height:36px;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .portrait-alive.is-alive > .brand-mark,
+  .portrait-alive.is-blinking::after{
+    animation:none !important;
+  }
+  .portrait-alive::after{
+    content:none;
+  }
+}
