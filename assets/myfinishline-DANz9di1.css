@@ -72,8 +72,57 @@ h3,.case-copy h3,.card h3,.site-card h3{
 .kicker:before{display:none !important;content:none !important;height:0;margin:0}
 .num{color:#1a1c1f;font-weight:500}
 
-.site-header{background:#f9f9f9e6;border-bottom:0;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-.site-header.is-scrolled{background:#fffffff5;border-bottom:0;box-shadow:0 8px 24px #1a1c1f0a}
+/* Sticky header glass — progressive blur like BEANABOX Nov report (.toc-bar / .toc-blur) */
+.site-header{
+  --k:0;
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:transparent !important;
+  border-bottom:0;
+  box-shadow:none !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
+.site-header.is-scrolled,
+.site-header.is-stuck{
+  background:transparent !important;
+  box-shadow:none !important;
+}
+.header-blur{
+  position:absolute;
+  inset:0 0 auto;
+  height:calc(100% + 7.5rem);
+  z-index:-1;
+  pointer-events:none;
+  background:linear-gradient(
+    to bottom,
+    rgba(249,249,249,calc(.55 * var(--k))),
+    rgba(249,249,249,calc(.22 * var(--k))) 42%,
+    rgba(249,249,249,0)
+  );
+}
+.header-blur i{
+  position:absolute;
+  inset:0;
+  backdrop-filter:blur(calc(var(--b) * var(--k)));
+  -webkit-backdrop-filter:blur(calc(var(--b) * var(--k)));
+  mask-image:var(--m);
+  -webkit-mask-image:var(--m);
+}
+.header-blur i:nth-child(1){--b:.5px;--m:linear-gradient(to top,transparent 0%,#000 12.5%,#000 25%,transparent 37.5%)}
+.header-blur i:nth-child(2){--b:1px;--m:linear-gradient(to top,transparent 12.5%,#000 25%,#000 37.5%,transparent 50%)}
+.header-blur i:nth-child(3){--b:2px;--m:linear-gradient(to top,transparent 25%,#000 37.5%,#000 50%,transparent 62.5%)}
+.header-blur i:nth-child(4){--b:4px;--m:linear-gradient(to top,transparent 37.5%,#000 50%,#000 62.5%,transparent 75%)}
+.header-blur i:nth-child(5){--b:8px;--m:linear-gradient(to top,transparent 50%,#000 62.5%,#000 75%,transparent 87.5%)}
+.header-blur i:nth-child(6){--b:16px;--m:linear-gradient(to top,transparent 62.5%,#000 75%,#000 87.5%,transparent 100%)}
+.header-blur i:nth-child(7){--b:32px;--m:linear-gradient(to top,transparent 75%,#000 87.5%)}
+@media (prefers-reduced-transparency:reduce){
+  .header-blur i{display:none}
+  .site-header.is-stuck .header-blur,
+  .site-header.is-scrolled .header-blur{background:rgba(249,249,249,.92);height:100%}
+}
+.site-header .header-bar{position:relative;z-index:1}
 .brand b{font-size:15px}
 .brand span{color:var(--muted);font-size:12px;font-weight:400}
 
@@ -327,10 +376,10 @@ img,svg,video{max-width:100%;height:auto}
   #beanabox .case-metrics li{
     padding:10px 4px !important;
     min-height:84px !important;
-    display:flex !important;
-    flex-direction:column !important;
-    align-items:center !important;
-    justify-content:center !important;
+    display:grid !important;
+    grid-template-rows:1.35rem 2.4em;
+    align-content:center;
+    justify-items:center;
     text-align:center;
     gap:4px;
   }
@@ -340,11 +389,11 @@ img,svg,video{max-width:100%;height:auto}
     font-weight:500 !important;
     background:transparent !important;
     padding:0 !important;
-    height:1.35rem !important;
-    line-height:1.35rem !important;
+    height:100% !important;
+    line-height:1 !important;
     white-space:nowrap;
   }
-  #beanabox .case-metrics span{min-height:2.4em}
+  #beanabox .case-metrics span{min-height:0 !important;height:100%}
   .metrics-kicker{font-size:11px;margin:8px 0 6px}
   .meta-row{gap:6px 10px;font-size:13px}
   .phones{min-height:230px;margin:4px 0 12px}
@@ -502,12 +551,22 @@ img,svg,video{max-width:100%;height:auto}
 .cases-group--products #beanabox .case-metrics li{
   min-height:0 !important;
   padding:10px 6px !important;
+  display:grid !important;
+  grid-template-rows:1.35rem 2.4em;
+  align-content:center;
+  justify-items:center;
+  gap:4px;
 }
 .cases-group--products #beanabox .case-metrics b{
   font-size:1rem !important;
+  height:100% !important;
+  display:flex !important;
+  align-items:flex-end;
+  justify-content:center;
 }
 .cases-group--products #beanabox .case-metrics span{
-  min-height:0;
+  min-height:0 !important;
+  height:100%;
   font-size:.68rem !important;
 }
 .cases-group--products #tourgenius .case-tiles{
@@ -697,10 +756,11 @@ img,svg,video{max-width:100%;height:auto}
   min-width:0;
   min-height:88px !important;
   height:100%;
-  display:flex !important;
-  flex-direction:column !important;
-  align-items:center !important;
-  justify-content:center !important;
+  display:grid !important;
+  grid-template-rows:1.5rem 2.6em;
+  align-content:center;
+  justify-items:center;
+  align-items:stretch;
   text-align:center;
   gap:6px;
   padding:12px 8px !important;
@@ -715,12 +775,16 @@ img,svg,video{max-width:100%;height:auto}
 .cases-track .case-metrics li::before{display:none !important;content:none !important}
 #beanabox .case-metrics b,
 .cases-track .case-metrics b{
-  flex:0 0 auto;
-  height:1.5rem;
+  display:flex !important;
+  align-items:flex-end;
+  justify-content:center;
+  width:100%;
+  height:100%;
+  margin:0;
   font-size:1.15rem !important;
   font-weight:500 !important;
   letter-spacing:-.03em;
-  line-height:1.5rem !important;
+  line-height:1 !important;
   white-space:nowrap;
   padding:0 !important;
   border-radius:0 !important;
@@ -729,11 +793,13 @@ img,svg,video{max-width:100%;height:auto}
 }
 #beanabox .case-metrics span,
 .cases-track .case-metrics span{
-  flex:0 0 auto;
-  min-height:2.5em;
-  display:flex;
+  display:flex !important;
   align-items:flex-start;
   justify-content:center;
+  width:100%;
+  height:100%;
+  min-height:0 !important;
+  margin:0;
   font-size:.72rem !important;
   font-weight:400 !important;
   line-height:1.25;
