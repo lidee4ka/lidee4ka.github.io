@@ -56,11 +56,14 @@
     />
     <script type="module" crossorigin src="./assets/myfinishline-Dg-Q-eZ1.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="stylesheet" crossorigin href="./assets/myfinishline-DANz9di1.css">
+    <link rel="stylesheet" crossorigin href="./assets/myfinishline-DANz9di1.css?v=metrics-glass-1">
   </head>
   <body>
     <a class="skip" href="#main" data-i18n="skip">К&nbsp;содержанию</a>
-    <header class="site-header">
+    <header class="site-header" style="--k: 0;">
+      <div class="header-blur" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
       <div class="wrap header-bar">
         <a class="brand" href="#hero">
           <img class="brand-mark" src="./avatar.jpg?v=4" alt="" width="42" height="42" />
@@ -670,5 +673,18 @@
         <img alt="" />
       </div>
     </dialog>
+  <script>
+    (function () {
+      var bar = document.querySelector(".site-header");
+      if (!bar) return;
+      function onScroll() {
+        var k = Math.min(1, Math.max(0, window.scrollY / 80));
+        bar.style.setProperty("--k", k.toFixed(3));
+        bar.classList.toggle("is-stuck", k > 0.05);
+      }
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
   </body>
 </html>
