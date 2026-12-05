@@ -798,6 +798,7 @@ img,svg,video{max-width:100%;height:auto}
   border-radius:0 !important;
   background:transparent !important;
   color:#000 !important;
+  opacity:1 !important;
   text-rendering:auto;
   text-align:center;
 }
@@ -813,7 +814,8 @@ img,svg,video{max-width:100%;height:auto}
   font-variant-numeric:inherit;
   font-feature-settings:inherit;
   letter-spacing:inherit;
-  color:inherit;
+  color:#000 !important;
+  opacity:1 !important;
   white-space:nowrap;
 }
 /* → missing from Plus Jakarta Sans (falls back); keep it on the digit baseline */
@@ -824,7 +826,8 @@ img,svg,video{max-width:100%;height:auto}
   box-sizing:border-box;
   margin:0;
   padding:0 .04em;
-  color:inherit !important;
+  color:#000 !important;
+  opacity:1 !important;
   font-family:inherit;
   font-size:1em !important;
   font-style:normal !important;
