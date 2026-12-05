@@ -1,0 +1,105 @@
+/* Progressive image placeholder: shimmer while lazy assets load */
+.img-slot{
+  position:relative;
+  display:block;
+  overflow:hidden;
+  background:#e8ebef;
+  max-width:100%;
+}
+.img-slot > img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  opacity:1;
+  transition:opacity .35s ease;
+}
+.img-slot.is-loading > img{
+  opacity:0;
+}
+.img-slot.is-loading::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  border-radius:inherit;
+  background:linear-gradient(110deg,#e4e8ed 20%,#f3f5f7 40%,#e4e8ed 60%);
+  background-size:200% 100%;
+  animation:img-shimmer 1.15s linear infinite;
+}
+@keyframes img-shimmer{
+  to{background-position:-200% 0}
+}
+@media (prefers-reduced-motion:reduce){
+  .img-slot.is-loading::after{animation:none;background:#e8ebef}
+  .img-slot > img{transition:none}
+}
+
+/* Site cards: keep reserved frame */
+.site-card > .img-slot,
+.cases-track--sites > .site-card > .img-slot{
+  width:100%;
+  aspect-ratio:16 / 10;
+  border-radius:0;
+}
+.site-card > .img-slot > img,
+.cases-track--sites > .site-card > .img-slot > img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  aspect-ratio:auto;
+}
+
+/* TourGenius tile grid */
+#tourgenius .case-tiles .img-slot{
+  width:100%;
+  aspect-ratio:4 / 3;
+}
+#tourgenius .case-tiles .img-slot > img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top;
+}
+
+/* Education thumbs already have fixed slot size */
+.edu-preview > .img-slot{
+  width:100%;
+  height:100%;
+}
+.edu-preview > .img-slot > img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:top center;
+}
+
+/* Phone mockups: slot inherits .phone positioning */
+.phones > .img-slot.phone,
+#beanabox .phones > .img-slot.phone,
+.cases-track .phones > .img-slot.phone{
+  background:transparent;
+}
+.phones > .img-slot.phone > img,
+#beanabox .phones > .img-slot.phone > img,
+.cases-track .phones > .img-slot.phone > img{
+  width:100%;
+  height:auto;
+}
+.phones > .img-slot.phone.is-loading::after,
+#beanabox .phones > .img-slot.phone.is-loading::after,
+.cases-track .phones > .img-slot.phone.is-loading::after{
+  border-radius:28px;
+}
+
+/* Case shots / visuals */
+.case-shot > .img-slot,
+.case-visual > .img-slot,
+.slide-strip > .img-slot{
+  width:100%;
+}
+.case-shot > .img-slot > img,
+.case-visual > .img-slot > img{
+  width:100%;
+}
