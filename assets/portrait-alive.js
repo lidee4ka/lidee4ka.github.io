@@ -2,37 +2,45 @@
   var REDUCE = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   function wrap(img) {
-    if (img.closest(".portrait-alive")) return img.closest(".portrait-alive");
+    var existing = img.closest(".portrait-alive");
+    if (existing) return existing;
+
     var parent = img.parentNode;
     if (!parent) return null;
+
     var frame = document.createElement("span");
     frame.className = "portrait-alive";
     frame.setAttribute("aria-hidden", "true");
-    parent.insertBefore(frame, img);
-    frame.appendChild(img);
-    return frame;
-  }
 
-  function scheduleBlink(frame) {
-    if (REDUCE.matches || !frame.classList.contains("is-alive")) return;
-    var wait = 4800 + Math.random() * 6200;
-    frame._blinkTimer = window.setTimeout(function () {
-      if (REDUCE.matches || !frame.isConnected) return;
-      frame.classList.add("is-blinking");
-      window.setTimeout(function () {
-        frame.classList.remove("is-blinking");
-        scheduleBlink(frame);
-      }, 180);
-    }, wait);
+    var scene = document.createElement("span");
+    scene.className = "portrait-alive__scene";
+
+    img.classList.add("portrait-alive__torso");
+
+    var head = img.cloneNode(false);
+    head.className = "portrait-alive__head";
+    head.removeAttribute("id");
+    head.removeAttribute("fetchpriority");
+    head.loading = "eager";
+    head.alt = "";
+    head.setAttribute("aria-hidden", "true");
+    head.decoding = img.decoding || "async";
+    if (img.currentSrc) head.src = img.currentSrc;
+    else if (img.src) head.src = img.src;
+
+    parent.insertBefore(frame, img);
+    frame.appendChild(scene);
+    scene.appendChild(img);
+    scene.appendChild(head);
+
+    return frame;
   }
 
   function awaken(frame) {
     if (REDUCE.matches) return;
-    // One frame after load so shimmer/layout settle first
     window.requestAnimationFrame(function () {
       window.requestAnimationFrame(function () {
         frame.classList.add("is-alive");
-        scheduleBlink(frame);
       });
     });
   }
@@ -67,16 +75,10 @@
     var frames = document.querySelectorAll(".portrait-alive");
     for (var i = 0; i < frames.length; i++) {
       var frame = frames[i];
-      if (frame._blinkTimer) {
-        window.clearTimeout(frame._blinkTimer);
-        frame._blinkTimer = null;
-      }
-      frame.classList.remove("is-blinking");
       if (REDUCE.matches) {
         frame.classList.remove("is-alive");
-      } else if (frame.querySelector(".brand-mark")) {
+      } else if (frame.querySelector(".portrait-alive__torso, .brand-mark")) {
         frame.classList.add("is-alive");
-        scheduleBlink(frame);
       }
     }
   }
