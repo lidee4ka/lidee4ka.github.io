@@ -1,0 +1,52 @@
+/* Skip layout/paint for off-screen CV blocks; HTML remains in DOM (no-JS OK). */
+[data-defer-section] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1100px;
+}
+
+/* Case blocks with image grids need taller placeholders */
+#tourgenius[data-defer-section] {
+  contain-intrinsic-size: auto 1500px;
+}
+#prototip[data-defer-section],
+#catalog-redesign[data-defer-section],
+#pixeltools[data-defer-section] {
+  contain-intrinsic-size: auto 1200px;
+}
+#sajty[data-defer-section] {
+  contain-intrinsic-size: auto 1400px;
+}
+#obo-mne[data-defer-section] {
+  contain-intrinsic-size: auto 1500px;
+}
+#opyt[data-defer-section] {
+  contain-intrinsic-size: auto 900px;
+}
+#obrazovanie[data-defer-section] {
+  contain-intrinsic-size: auto 1100px;
+}
+#kontakty[data-defer-section] {
+  contain-intrinsic-size: auto 700px;
+}
+
+@media (min-width: 901px) {
+  [data-defer-section] {
+    contain-intrinsic-size: auto 900px;
+  }
+  #tourgenius[data-defer-section] {
+    contain-intrinsic-size: auto 1200px;
+  }
+  #sajty[data-defer-section] {
+    contain-intrinsic-size: auto 1100px;
+  }
+  #obo-mne[data-defer-section] {
+    contain-intrinsic-size: auto 1000px;
+  }
+  #opyt[data-defer-section],
+  #obrazovanie[data-defer-section] {
+    contain-intrinsic-size: auto 720px;
+  }
+  #kontakty[data-defer-section] {
+    contain-intrinsic-size: auto 520px;
+  }
+}
