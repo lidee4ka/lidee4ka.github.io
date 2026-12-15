@@ -56,16 +56,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <script src="./assets/cache-bust.js" data-version-url="./version.json" defer></script>
-    <script src="./assets/img-loading.js?v=2026-12-12-i" defer></script>
+    <script src="./assets/img-loading.js?v=2026-12-15-e" defer></script>
     <script type="module" crossorigin src="./assets/myfinishline-Dg-Q-eZ1.js?v=lightbox-fit-1"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="stylesheet" crossorigin href="./assets/myfinishline-DANz9di1.css?v=2026-12-12-i">
-    <link rel="stylesheet" href="./assets/img-loading.css?v=2026-12-12-i">
+    <link rel="stylesheet" crossorigin href="./assets/myfinishline-DANz9di1.css?v=2026-12-15-e">
+    <link rel="stylesheet" href="./assets/img-loading.css?v=2026-12-15-e">
+    <link rel="stylesheet" href="./assets/section-defer.css?v=2026-12-15-e">
+    <script src="./assets/section-defer.js?v=2026-12-15-e" defer></script>
   </head>
   <body>
     <a class="skip" href="#main" data-i18n="skip">К&nbsp;содержанию</a>
@@ -209,13 +219,13 @@
                   src="./sites/beanabox-phone-catalog.webp"
                   alt=""
                   width="507"
-                  height="920" loading="lazy" />
+                  height="920" loading="lazy" / decoding="async">
                 <img
                   class="phone phone--bot"
                   src="./sites/beanabox-phone-bot.webp"
                   alt=""
                   width="507"
-                  height="920" loading="lazy" />
+                  height="920" loading="lazy" / decoding="async">
               </div>
             </div>
             <p class="phones-caption" data-i18n="bb.caption">
@@ -264,7 +274,7 @@
           </article>
 
           
-<article class="case case--stack" id="tourgenius">
+<article class="case case--stack" id="tourgenius" data-defer-section>
             <div class="case-copy">
               <span class="tag" data-i18n="tg.tag">ТурГений</span>
               <h3 data-i18n="tg.h3">Telegram-first Travel Tech MVP</h3>
@@ -299,12 +309,12 @@
               </p>
             </div>
             <div class="case-tiles" aria-label="Скрины из презентации ТурГений">
-              <img src="./cases/tourgenius-01.jpg" alt="Макет Mini App ТурГений: карточка места в ленте" data-i18n-alt="tg.alt1" loading="lazy" />
-              <img src="./cases/tourgenius-02.jpg" alt="Продукт, проблема и решение ТурГения" data-i18n-alt="tg.alt2" loading="lazy" />
-              <img src="./cases/tourgenius-03.jpg" alt="Экраны Mini App ТурГений" data-i18n-alt="tg.alt3" loading="lazy" />
-              <img src="./cases/tourgenius-04.jpg" alt="Слайд презентации ТурГений" data-i18n-alt="tg.alt5" loading="lazy" />
-              <img src="./cases/tourgenius-05.jpg" alt="Зоны ответственности и подход Zero-to-One" data-i18n-alt="tg.alt4" loading="lazy" />
-              <img src="./cases/tourgenius-06.jpg" alt="Слайд презентации ТурГений" data-i18n-alt="tg.alt6" loading="lazy" />
+              <img src="./cases/tourgenius-01.jpg" alt="Макет Mini App ТурГений: карточка места в ленте" data-i18n-alt="tg.alt1" loading="lazy" / decoding="async">
+              <img src="./cases/tourgenius-02.jpg" alt="Продукт, проблема и решение ТурГения" data-i18n-alt="tg.alt2" loading="lazy" / decoding="async">
+              <img src="./cases/tourgenius-03.jpg" alt="Экраны Mini App ТурГений" data-i18n-alt="tg.alt3" loading="lazy" / decoding="async">
+              <img src="./cases/tourgenius-04.jpg" alt="Слайд презентации ТурГений" data-i18n-alt="tg.alt5" loading="lazy" / decoding="async">
+              <img src="./cases/tourgenius-05.jpg" alt="Зоны ответственности и подход Zero-to-One" data-i18n-alt="tg.alt4" loading="lazy" / decoding="async">
+              <img src="./cases/tourgenius-06.jpg" alt="Слайд презентации ТурГений" data-i18n-alt="tg.alt6" loading="lazy" / decoding="async">
             </div>
           </article>
         
@@ -327,7 +337,7 @@
           </div>
           <div class="cases-rail" tabindex="0" aria-label="Гипотезы и прототипы">
               <div class="cases-track">
-<article class="case case--stack case--vibe" id="prototip">
+<article class="case case--stack case--vibe" id="prototip" data-defer-section>
             <div class="case-copy">
               <div class="case-head">
                 <div class="case-head-main">
@@ -372,10 +382,10 @@
               <img
                 src="./sites/lot-v-puti.jpg"
                 alt="Кликабельный прототип «Лоты в&nbsp;пути»: каталог, баннер на&nbsp;карте и&nbsp;трекинг лота"
-                data-i18n-alt="pr.alt" loading="lazy" />
+                data-i18n-alt="pr.alt" loading="lazy" / decoding="async">
             </figure>
           </article>
-<article class="case case--stack case--vibe" id="catalog-redesign">
+<article class="case case--stack case--vibe" id="catalog-redesign" data-defer-section>
             <div class="case-copy">
               <div class="case-head">
                 <div class="case-head-main">
@@ -418,10 +428,10 @@
               <img
                 src="./sites/catalog-redesign.png"
                 alt="Кликабельный прототип редизайна каталога BEANABOX: рубрикатор, фильтры и&nbsp;карточки лотов"
-                data-i18n-alt="cr.alt" loading="lazy" />
+                data-i18n-alt="cr.alt" loading="lazy" / decoding="async">
             </figure>
           </article>
-<article class="case case--stack case--vibe" id="pixeltools">
+<article class="case case--stack case--vibe" id="pixeltools" data-defer-section>
             <div class="case-copy">
               <div class="case-head">
                 <div class="case-head-main">
@@ -458,7 +468,7 @@
             <figure class="case-shot case-shot--proto">
               <img
                 src="./sites/pixeltools-cjm.png"
-                alt="Тестовое Пиксель Плюс: CJM и ТЗ AI Пиксель Тулс — шапка отчёта" loading="lazy" />
+                alt="Тестовое Пиксель Плюс: CJM и ТЗ AI Пиксель Тулс — шапка отчёта" loading="lazy" / decoding="async">
             </figure>
           </article>
 </div>
@@ -467,7 +477,7 @@
         </div>
 
       
-<div class="cases-group cases-group--sites" id="sajty">
+<div class="cases-group cases-group--sites" id="sajty" data-defer-section>
           <div class="wrap cases-group-body">
             <div class="cases-group-head">
               <div>
@@ -496,7 +506,7 @@
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
-                  <img src="./behance/rzeka.jpg" alt="Концепт rzeka: адаптивный сайт IT-компании" data-i18n-alt="rzeka.alt" loading="lazy" />
+                  <img src="./behance/rzeka.jpg" alt="Концепт rzeka: адаптивный сайт IT-компании" data-i18n-alt="rzeka.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Behance</span>
                     <h3>rzeka</h3>
@@ -509,7 +519,7 @@
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
-                  <img src="./behance/fish-farming.jpg" alt="Концепт лендинга Fish Farming" data-i18n-alt="fish.alt" loading="lazy" />
+                  <img src="./behance/fish-farming.jpg" alt="Концепт лендинга Fish Farming" data-i18n-alt="fish.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Behance</span>
                     <h3>Fish Farming</h3>
@@ -522,7 +532,7 @@
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                 >
-                  <img src="./behance/holoway.jpg" alt="Редизайн лендинга Holoway Analytics" data-i18n-alt="holo.alt" loading="lazy" />
+                  <img src="./behance/holoway.jpg" alt="Редизайн лендинга Holoway Analytics" data-i18n-alt="holo.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Behance</span>
                     <h3>Holoway Analytics</h3>
@@ -530,7 +540,7 @@
                   </div>
                 </a>
                 <a class="card site-card" href="https://beanabox.ru/" target="_blank" rel="nofollow noopener noreferrer">
-                  <img src="./sites/beanabox.jpg" alt="Главный экран beanabox.ru" data-i18n-alt="beanabox.alt" loading="lazy" />
+                  <img src="./sites/beanabox.jpg" alt="Главный экран beanabox.ru" data-i18n-alt="beanabox.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Сайт</span>
                     <h3>beanabox.ru</h3>
@@ -538,7 +548,7 @@
                   </div>
                 </a>
                 <a class="card site-card" href="https://altaytrip.ru/" target="_blank" rel="nofollow noopener noreferrer">
-                  <img src="./sites/altaytrip.jpg" alt="Главный экран altaytrip.ru" data-i18n-alt="altay.alt" loading="lazy" />
+                  <img src="./sites/altaytrip.jpg" alt="Главный экран altaytrip.ru" data-i18n-alt="altay.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Сайт</span>
                     <h3>altaytrip.ru</h3>
@@ -546,7 +556,7 @@
                   </div>
                 </a>
                 <a class="card site-card" href="https://marikosheleva.ru/" target="_blank" rel="nofollow noopener noreferrer">
-                  <img src="./sites/marikosheleva.jpg" alt="Главный экран marikosheleva.ru" data-i18n-alt="mari.alt" loading="lazy" />
+                  <img src="./sites/marikosheleva.jpg" alt="Главный экран marikosheleva.ru" data-i18n-alt="mari.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Сайт</span>
                     <h3>marikosheleva.ru</h3>
@@ -554,7 +564,7 @@
                   </div>
                 </a>
                 <a class="card site-card" href="https://egorovaphoto.com/" target="_blank" rel="nofollow noopener noreferrer">
-                  <img src="./sites/egorovaphoto.jpg" alt="Главный экран egorovaphoto.com" data-i18n-alt="ego.alt" loading="lazy" />
+                  <img src="./sites/egorovaphoto.jpg" alt="Главный экран egorovaphoto.com" data-i18n-alt="ego.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Сайт</span>
                     <h3>egorovaphoto.com</h3>
@@ -562,7 +572,7 @@
                   </div>
                 </a>
                 <a class="card site-card" href="https://nattulev.wfolio.pro" target="_blank" rel="nofollow noopener noreferrer">
-                  <img src="./sites/nattulev.jpg" alt="Главный экран nattulev.wfolio.pro" data-i18n-alt="natt.alt" loading="lazy" />
+                  <img src="./sites/nattulev.jpg" alt="Главный экран nattulev.wfolio.pro" data-i18n-alt="natt.alt" loading="lazy" / decoding="async">
                   <div class="site-card-body">
                     <span class="site-card-kind">Сайт</span>
                     <h3>nattulev.wfolio.pro</h3>
@@ -576,7 +586,7 @@
 
       </section>
 
-      <section class="section" id="obo-mne">
+      <section class="section" id="obo-mne" data-defer-section>
         <div class="wrap">
           <div class="section-head">
             <h2 data-i18n="why.title">Подход к&nbsp;работе</h2>
@@ -620,7 +630,7 @@
         </div>
       </section>
 
-      <section class="section" id="opyt">
+      <section class="section" id="opyt" data-defer-section>
         <div class="wrap">
           <div class="section-head">
             <h2 data-i18n="exp.title">Опыт</h2>
@@ -660,7 +670,7 @@
         </div>
       </section>
 
-      <section class="section" id="obrazovanie">
+      <section class="section" id="obrazovanie" data-defer-section>
         <div class="wrap">
           <div class="section-head">
             <h2 data-i18n="edu.title">Образование</h2>
@@ -668,7 +678,7 @@
           <div class="edu-grid">
             <article class="card edu-card">
               <button type="button" class="edu-preview" data-lightbox="./education/dipl-02.jpg" aria-label="Открыть сертификат Skillbox Product Management">
-                <img src="./education/dipl-02.jpg" alt="Сертификат Skillbox · Профессия Продакт-менеджер, 455 академ. ч." width="200" height="280" loading="lazy" />
+                <img src="./education/dipl-02.jpg" alt="Сертификат Skillbox · Профессия Продакт-менеджер, 455 академ. ч." width="200" height="280" loading="lazy" / decoding="async">
               </button>
               <div class="edu-body">
                 <p class="when">2023–2024</p>
@@ -679,7 +689,7 @@
             </article>
             <article class="card edu-card">
               <button type="button" class="edu-preview" data-lightbox="./education/dipl-03.jpg" aria-label="Открыть сертификат Skillbox Product Designer">
-                <img src="./education/dipl-03.jpg" alt="Сертификат Skillbox · Продуктовый дизайнер" width="200" height="280" loading="lazy" />
+                <img src="./education/dipl-03.jpg" alt="Сертификат Skillbox · Продуктовый дизайнер" width="200" height="280" loading="lazy" / decoding="async">
               </button>
               <div class="edu-body">
                 <p class="when">2024</p>
@@ -690,7 +700,7 @@
             </article>
             <article class="card edu-card">
               <button type="button" class="edu-preview" data-lightbox="./education/dipl-04.jpg" aria-label="Открыть диплом Неологии">
-                <img src="./education/dipl-04.jpg" alt="Диплом о профессиональной переподготовке · Неология · Веб-дизайнер, 277 академ. ч." width="200" height="280" loading="lazy" />
+                <img src="./education/dipl-04.jpg" alt="Диплом о профессиональной переподготовке · Неология · Веб-дизайнер, 277 академ. ч." width="200" height="280" loading="lazy" / decoding="async">
               </button>
               <div class="edu-body">
                 <p class="when">2022–2023</p>
@@ -701,7 +711,7 @@
             </article>
             <article class="card edu-card">
               <button type="button" class="edu-preview" data-lightbox="./education/dipl-05.jpg" aria-label="Открыть диплом SKAENG">
-                <img src="./education/dipl-05.jpg" alt="Диплом о профессиональной переподготовке · SKAENG · Инженер по тестированию, 475 ч." width="200" height="280" loading="lazy" />
+                <img src="./education/dipl-05.jpg" alt="Диплом о профессиональной переподготовке · SKAENG · Инженер по тестированию, 475 ч." width="200" height="280" loading="lazy" / decoding="async">
               </button>
               <div class="edu-body">
                 <p class="when">2021–2022</p>
@@ -712,7 +722,7 @@
             </article>
             <article class="card edu-card">
               <button type="button" class="edu-preview" data-lightbox="./education/dipl-01.jpg" aria-label="Открыть диплом ЯрГУ">
-                <img src="./education/dipl-01.jpg" alt="Диплом о высшем образовании · ЯрГУ · специалист по социальной работе" width="200" height="280" loading="lazy" />
+                <img src="./education/dipl-01.jpg" alt="Диплом о высшем образовании · ЯрГУ · специалист по социальной работе" width="200" height="280" loading="lazy" / decoding="async">
               </button>
               <div class="edu-body">
                 <p class="when">2000–2005</p>
@@ -725,7 +735,7 @@
         </div>
       </section>
 
-      <section class="section" id="kontakty">
+      <section class="section" id="kontakty" data-defer-section>
         <div class="wrap">
           <div class="contacts">
             <div>
